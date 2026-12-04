@@ -1,0 +1,1476 @@
+PAGE 1
+ 
+Uso Público 
+Información de acceso público. 
+ 
+ 
+ 
+ 
+  
+Indicadores Básicos de Tarjetas de C rédito 
+Datos a junio de 2025 
+PAGE 2
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 2 
+ 
+ 
+ 
+ 
+Este reporte se publica en cumplimiento del artículo 4 Bis 2 de la Ley para la Transparencia y 
+Ordenamiento de los Servicios Financieros.1 
+ 
+ADVERTENCIA 
+ 
+Este reporte se elaboró con información proporcionada por instituciones de banca múltiple y 
+sociedades financieras de objeto múltiple reguladas correspondiente a tarjetas de crédito de 
+aceptación generalizada2 para personas físicas que se encontraban al corriente en sus pagos en 
+junio de 2025.3 
+Cuando las instituciones de banca múltiple y sociedades financieras de objeto múltiple reguladas 
+efectúan cambios a los datos originalmente reportados, el Banco de México hace las 
+modificaciones correspondientes, por lo que la información tiene carácter preliminar y está sujeta a 
+revisión.4 
+ 
+1 Artículo 4 Bis 2: “Con el objeto de incrementar la competencia en el sistema financiero, el Banco de México publica rá 
+bimestralmente información e indicadores sobre el comportamiento de las tasas de interés y comisiones 
+correspondientes a los diferentes s egmentos del mercado, a fin de que los usuarios  cuenten con información que les 
+permita comparar el costo que cobran las instituciones de crédito, sociedades financieras de objeto limitado y 
+sociedades financieras de objeto múltiple reguladas en los difere ntes productos que ofrecen”.  
+2 No se incluye información de tarjetas que solamente se aceptan en comercios específicos,  como tarjeta s 
+departamentales.  
+3 Elaborado con datos proporcionados por las instituciones de crédito  y sociedades financieras de objeto múltiple 
+reguladas (sofomes reguladas)  al 21 de octubre de 202 5. Cifras sujetas a revisión.  
+4 Es posible encontrar información histórica similar a la presentada en varias secciones de este reporte a través de la 
+herramienta “Análisis de indicadores de crédito (tasas de interés)” que el Banco de México pone a disposición de l as 
+personas usuarias a través de la siguiente dirección electrónica: http://www.banxico.org.mx/PortalTranspCompSistFin/   
+PAGE 3
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 3 
+CONTENIDO 
+ 
+1. Introducción................................ ................................ ................................ .............  4 
+2. El mercado de tarjetas de crédito y la evolución de indicadores agregados ........................  5 
+3. Condiciones de oferta de las tarjetas de crédito ................................ ............................  8 
+3.1     Conformación de la cartera comparable................................ ..............................  9 
+3.2     Características de la cartera comparable de tarjetas de crédito ..............................  9 
+3.3    Tabulados comparativos de las características de los créditos entre instituciones, por 
+comportamiento de pago y por tipo de tarjeta ................................ ...................... 18 
+4. Información básica por institución intermediaria y distribución del saldo de crédito otorgado 
+para la clientela no-totalera................................ ................................ ....................... 26 
+5. Apéndice: Información metodológica................................ ................................ .......... 31 
+5.1 Universo de créditos incluidos en el reporte ................................ .......................... 31 
+5.2 Cálculo de tasas de interés ................................ ................................ .................. 32 
+5.3 Criterios de inclusión de instituciones ................................ ................................ ...33 
+ 
+  
+PAGE 4
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 4 
+1. Introducción 
+La finalidad de este reporte es proporcionar, al público en general y a los analistas, elementos para 
+facilitar las comparaciones de oferta y dar seguimiento a los términos de las tarjetas de crédito que 
+las instituciones de banca múltiple y las sociedades financieras de objeto múltiple reguladas (SOFOM 
+E.R.) ofrecen a la población, con el objeto de brindar mejor información a las personas usuarias de 
+estas , propiciar una mejor toma de decisiones y fomentar la competencia en este mercado. 
+Este reporte forma parte de la serie de Reportes de Indicadores Básicos (RIB) dedicados a divulgar 
+información que permite comparar las condiciones en que se otorgan las tarjetas de crédito, de 
+conformidad con la Ley para la Transparencia y Ordenamiento de los Servicios Financieros (LTOSF). 
+El reporte contiene indicadores de las tarjetas de crédito que otorgan las instituciones de banca 
+múltiple y las sociedades financieras de objeto múltiple reguladas (SOFOM E. R.) . No se incluye 
+información de las tarjetas emitidas por tiendas departamentales ni por instituciones oferentes no 
+reguladas porque actualmente el Banco de México no dispone de información de este tipo de 
+instituciones. 
+Este documento se estructura de la siguiente manera: la primera sección consiste en esta 
+introducción, que muestra una visión gene ral del contenido del reporte. L a segunda sección 
+presenta un panorama a nivel agregado del saldo, morosidad y concentración de la cartera  de las 
+tarjetas de crédito que otorgaron instituciones de banca múltiple  y las SOFOM E.R . La tercera 
+sección exhibe, en primera instancia, una descripción del comportamiento del pago del total de 
+tarjetas reportadas al Banco de México; posteriormente, se describen las condiciones en que se 
+ofrecen las tarjetas que conforman la denominada cartera comparable,5 incluyendo indicadores de 
+tasas de interés, saldo otorgado con y sin promociones y comportamiento de pago, tanto para el 
+sistema como para las instituciones de manera individual. La cuarta sección contiene gráficos de la 
+distribución del saldo por niveles de tasas de interés de cada una de las instituciones incluidas en el 
+reporte. Finalmente, se presenta un apéndice con información metodológica. 
+La información desagregada a nivel institución que se usa para construir los indicadores, gráficos y 
+cuadros qu e se muestran en este reporte proviene del “Formulario de créditos al consumo 
+revolventes (CR)”,6 en el que instituciones de banca múltiple y SOFOM E. R. proporcionan al Banco 
+de México información bimestral de cada uno de los créditos revolventes dispuestos en tarjetas de 
+crédito en operación; los indicadores que aquí se presentan se obtienen agregando la información 
+individual, al nivel de cada una de las instituciones y del sistema en su conjunto. Para los indicadores 
+correspondientes a la evolución agregada , que se muestran en la segunda sección , se utiliza 
+información contable publicada por la Comisión Nacional Bancaria y de Valores (CNBV). 
+ 
+5 La cartera comparable  está constituida por tarjetas de crédito  que tienen características similares a través de 
+instituciones. Por ejemplo, no serían comparables las tarjetas de crédito que una institución ofrece a su persona l 
+empleado porque son otorgad as en condiciones especiales, de modo que estos créditos no forma n parte de la cartera 
+comparable. En el apéndice metodológico se explican los filtros que se imponen para incluir, a partir de la subsección 
+3.1, solamente créditos comparables.  
+6 Para mayor información sobre el contenido del “Formulario de créditos al con sumo revolvente” que el Banco de México 
+recaba bimestralmente por parte de las instituciones reguladas, ver:  
+https://www.banxico.org.mx/waFormulariosDGASF/WEB/wwwformulariosCR_BM_PDF.jsp  
+PAGE 5
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 5 
+2. El mercado de tarjetas de crédito y la evolución de indicadores agregados 
+Las tarjetas de crédito constituyen uno de los principales productos de crédito al consumo y uno de 
+los medios de pago más populares. Sus principales características son: 
+• Son otorgadas por las instituciones financieras a las personas que cumplen con los requisitos 
+para adquirirlas. 
+• La institución emisora asigna a cada una de las personas que conforman su  clientela una 
+línea de crédito dependiendo, entre otros elementos, de su nivel de ingreso y de riesgo. 
+• Las personas usuarias de las tarjetas, llamad as, comúnmente, personas tarjetahabientes, 
+efectúan pagos de bienes y servicios con sus tarjetas  sin sobrepasar la línea de crédito 
+asignada.  
+• El crédito otorgado no tiene garantía y la tarjeta puede ser utilizada para pagar en  los 
+comercios que la admitan y para obtener dinero en efectivo a cuenta de la línea de crédito. 
+• Al final de un plazo de facturación, regularmente de un mes, las personas tarjetahabientes 
+deben pagar a la institución otorgante, al menos, el pago mínimo exigido para poder seguir 
+usando su línea de crédito. Si el pago de la deuda es parcial y mayor o igual al pago mínimo, 
+se deben pagar intereses sobre la deuda acumulada  (clientela no-totalera); si se cubre la 
+totalidad de la deuda, las personas tarjetahabientes no pagan intereses por el crédito 
+recibido (clientela totalera). 
+Esta segunda sección utiliza información publicada por la CNBV, de junio de 2024 a junio de 2025, 
+el saldo de la cartera de tarjetas de crédito aumentó 7.6 por ciento en términos reales, 7 siendo el 
+tipo de crédito con el tercer incremento más pronunciado en este periodo de entre los distintos 
+tipos de créditos al consumo otorgados por la banca múltiple consolidada (superado por los créditos 
+personales y automotrices).8 Este crecimiento en la cartera de tarjetas de crédito se da después de 
+que entre junio de 2023 y junio de 2024 dicha cartera hubiera experimentado un crecimiento de 9.5 
+por ciento en términos reales (Gráfica 1a).9 La cartera de tarjetas de crédito constituyó, en junio de 
+2025, el 36.9 por ciento de la cartera total de crédito al consumo (Gráfica 1b). 
+ 
+ 
+ 
+ 
+7 La tasa de inflación observada en el periodo de junio de 2024  a junio de 2025  fue de 4.3 por ciento.  
+8 La banca múltiple consolidada contiene información de los bancos y de las SOFOM E. R. asociadas a ellos.  En marzo de 
+2024, la cartera de crédito automotriz de Cetelem, Sociedad Financiera de Objeto Múltiple Regulada, pasó a formar parte 
+de Grupo Financiero Inbursa. Esta adquisición se refleja en el aumento de 4 2.9 por ciento en el saldo de créditos 
+automotrices en junio de 202 4; si dicha adquisición no hubiese ocurrido, el crecimiento hubiese sido de 19.4  por ciento. 
+Los datos de ju nio de 2024 y junio de 2025 ya incorporan la información de la cartera de crédito automotriz de Cetelem.  
+9 Existen instituciones otorgantes no bancari as de tarjetas de crédito (como las tiendas departamentales) que no es tá n 
+incluid as en estas cifras. 
+PAGE 6
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 6 
+Gráfica 110 
+Evolución de la cartera de crédito al consumo otorgado por la banca múltiple consolidada 
+a. Tasa de crecimiento real anual del saldo de los 
+créditos 
+Por ciento  
+b. Cartera total de crédito al consumo11  
+ 
+Miles de millones de pesos corrientes  
+  
+Nota: Tasa de crecimiento real entre los meses de junio de cada 
+año. 
+Fuente: CNBV. Cifras a junio de 2025. 
+Nota: La cartera total es igual a la suma de la cartera vigente y la vencida.  
+Fuente: CNBV. Cifras a junio de 2025. 
+La categoría “Otros créditos de consumo” considera adquisición de bienes 
+muebles, operaciones de arrendamiento capitalizable y otros créditos. 
+ 
+Considerando información de la CNBV, el índice de morosidad12 de tarjetas de crédito se ubicó en 
+3.3 por ciento en junio de 2025, nivel superior al observado en créditos de nómina y automotrices, 
+pero inferior al de créditos personales y microcréditos (Gráfica 2a).13 Por su parte, e l índice de 
+ 
+10 La Gráfica 1 presenta información proveniente de la CNBV y que corresponde a la banca múltiple consolidada, es decir, 
+a bancos y SOFOM E.R. que pertenecen a un grupo financiero bancario.  
+11 A partir de 2022, la CNBV comenzó a clasificar a los microcréditos como un tipo de crédito al consumo. Anteriormente, 
+estos estaban clasificados dentro de los créditos personales y otros créditos al consumo.  
+12 El índice de morosidad es la razón de cartera  vencida (cartera en etapa  tres) entre la cartera total  (considera cartera 
+valuada en valor razonable , es decir, a su valor de mercado actual que es el precio de  salida que, a la fecha de valuación, 
+se recibiría por  vender un activo o se pagaría por transf erir un pasivo en una  transacción ordenada entre participantes 
+del mercado  en la fecha de medición ). 
+13 En marzo de 2020, la Comisión Nacional Bancaria y de Valores (CNBV) emitió modificaciones a la regulación aplicable a 
+las instituciones de banca múltiple  a fin de incorporar adecuaciones a los criterios contables alineados con el estándar 
+internacional IFRS9 , modificaciones que  entrarían en vigor el 1 de enero de 2021. En diciembre de 2020, derivado de la 
+reducción en la capacidad operativa y de re cursos humanos ante las medidas sanitarias adoptadas por la contingencia 
+de COVID -19, la CNBV postergó por un año su adopción, hasta enero de 2022. Dichas medidas consisten en la 
+clasificación de la cartera en tres etapas, las cuales dependen del nivel de deterioro de los créditos. La etapa uno 
+incorpora aquellos créditos con menos de 30 días de atraso; la etapa dos incluye aquellos con un atraso de entre 30 y 
+89 días, en tanto que la etapa tres corresponde a aquellos créditos con 90 días o más de atraso.  
+0%
+5%
+10%
+15%
+20%
+25%
+30%
+35%
+40%
+45%
+50%
+        Personales        Nómina        Tarjeta
+         de
+       Crédito
+          Automotriz
+2023-2024 sin Cetelem
+2023-2024 Cetelem
+2024-2025
+0
+200
+400
+600
+800
+1,000
+1,200
+1,400
+1,600
+1,800
+2,000
+Jun-22
+Oct-22
+Feb-23
+Jun-23
+Oct-23
+Feb-24
+Jun-24
+Oct-24
+Feb-25
+Jun-25
+Nómina
+Personales
+Automotriz
+Microcréditos
+Otros créditos
+de consumo
+Tarjeta de
+crédito
+PAGE 7
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 7 
+morosidad ajustado (IMORA),14 que considera las quitas y castigos que realizan las instituciones,15 
+alcanzó el valor de 12.8 por ciento (Gráfica 2b) en junio de 2025.16 
+ 
+Gráfica 217 
+Índice de morosidad y morosidad ajustado de la cartera de crédito al consumo otorgada por la 
+banca múltiple consolidada 
+a. Índice de morosidad b. Índice de morosidad ajustado 
+   
+      Fuente: CNBV. Cifras a junio de 2025.  
+En cuanto a la concentración en el mercado de tarjetas de crédito otorgadas por bancos y SOFOM 
+E. R., a partir de 2022 estos indicadores se han mantenido prácticamente constantes. El índice de 
+ 
+14 El índice de morosidad ajustado es la razón de cartera vencida  (cartera en etapa tres) más la cartera castigada en los 
+doce meses inmediatos anteriores, entre la cartera total (considera cartera valuada en valor razonable) más la cartera 
+castigada en los doce meses previos.  
+15 Las aplicaciones o castigos de la cartera vencida se definen como la cancelación del crédito cuando existe evidencia 
+suficiente de que el crédito no será recuperado. Para una explicación detallada del IMORA, ver Banco de México, Reporte 
+del Sistema Financiero , 2007 ; ver: 
+https://www.banxico.org.mx/publicaciones -y-prensa/reportes -sobre-el-sistema-financiero/%7B21F0A8B2 -1A91-0C97 -
+4E73-6CB509497D0C%7D.pdf  
+16 El 27 de marzo  de 2020  la Comisión Nacional Bancaria y de Valores (CNBV) emitió los Criterios Contables Especia les 
+(CCE), que fueron ajustados en abril de 2020 y, posteriormente, en junio del mismo año,  con la finalidad de que l a s 
+entidades financieras  que lo desearan pudieran  ofrecer programas de apoyo temporal a su cliente la a fin de mitigar los 
+efectos económicos de la contingencia del COVID -19. Algunos de estos criterios permitían a las instituciones que así lo 
+desearan, dife rir total o parcialmente el pago de intereses y capital por parte de las personas acreditadas, sin tener que 
+constituir reservas adicionales por esos créditos  (véase la nota 11) . Estas medidas pudieran verse reflejadas en una 
+disminución de la morosidad qu e se reporta durante el segundo y tercer trimestres de 2020 en las gráficas.  
+17 La Gráfica 2 presenta información proveniente de la CNBV y que corresponde a la banca múltiple consolidada, es decir, 
+a bancos y SOFOM E.R. que pertenecen a un grupo financiero bancario.  
+4.5%
+3.5%
+3.3%
+2.9%
+1.1%
+0%
+1%
+2%
+3%
+4%
+5%
+6%
+Jun-22
+Oct-22
+Feb-23
+Jun-23
+Oct-23
+Feb-24
+Jun-24
+Oct-24
+Feb-25
+Jun-25
+Personales
+Microcréditos
+Tarjeta de
+crédito
+Nómina
+Automotriz
+12.8%12.7%
+12.1%
+10.6%
+2.8%
+0%
+2%
+4%
+6%
+8%
+10%
+12%
+14%
+Jun-23
+Oct-23
+Feb-24
+Jun-24
+Oct-24
+Feb-25
+Jun-25
+Tarjeta de
+crédito
+Microcréditos
+Personales
+Nómina
+Automotriz
+PAGE 8
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 8 
+Herfindahl-Hirschman18 (IHH) desde diciembre de 2021 fue disminuyendo hasta octubre de 2023, 
+cuando se ubicó en 1,897 puntos; de noviembre de 2023 a marzo de 2025 se ha situado en un rango 
+de entre 1,913 a 1931 y en los últimos tres periodos ha aumentado  hasta los 1,9 47 puntos 
+observados en junio de 2025. El IHH de tarjetas de crédito se mantuvo por debajo del de créditos 
+de nómina, pero por encima del de créditos personales y de autos. La participación acumulada de 
+las dos entidades oferentes más grandes (CR2) ha permanecido entre 54.1 y 56.1, en junio de 2025 
+se ubicó en  55.7; para las cinco instituciones con mayor participación  (CR5), este indicador ha 
+variado entre 85.5 y 86.7, en junio de 2025 se situó en 85.5 (Gráficas 3a y 3b).  
+Gráfica 319 
+Concentración en el mercado de tarjetas de crédito 
+(con base en el saldo de la cartera de banca múltiple consolidada) 
+a. Evolución de los niveles de concentración 
+en el mercado de tarjetas de crédito 
+b. IHH para diversos tipos de crédito en 
+junio de 2025 
+ 
+ 
+ 
+Nota: IHH corresponde al índice de Herfindahl -Hirschman, CR2 es la participación acumulada del saldo de las dos instituciones con 
+mayor cartera y CR5 es la participación acumulada de las cinco instituciones con mayor cartera. En la gráfica no se incluyó el  IHH de 
+Microcréditos, que es el tipo de crédito con mayor índice de concentración: en junio de 2025 fue de 9,304. 
+Fuente: CNBV, cifras a junio de 2025. 
+3. Condiciones de oferta de las tarjetas de crédito 
+En junio de 2025, las instituciones de banca múltiple y sociedades financieras de objeto múltiple 
+reguladas reportaron al Banco de México un total de 35.3 millones de tarjetas para personas físicas, 
+con un saldo de crédito total de 605.0 miles de millones de pesos. La diversidad de los productos 
+que conforman la cartera de tarjetas de crédito es amplia. En algunas dimensiones los productos no 
+son comparables entre sí debido, principalmente, a que ofrecen beneficios diferenciados por perfil 
+ 
+18 El índice de Herfindahl -Hirschman (IHH) se obtiene de sumar las participaciones en el saldo  de todas las instituciones 
+oferentes , al cuadrado . En el análisis de fusiones en México, la Comisión Federal de Competencia Económica ha 
+establecido límites del IHH para autorizar una fusión: el nivel resultante debe ser menor a 2 ,000 puntos o el incremento 
+menor a 75 puntos (DOF, 24 de julio de 1998).  
+19 La Gráfica 3 presenta información proveniente de la CNBV y que corresponde  a la banca múltiple consolidada, es decir, 
+a bancos y SOFOM E.R. que pertenecen a un grupo financiero bancario.  
+30
+40
+50
+60
+70
+80
+90
+100
+0
+500
+1,000
+1,500
+2,000
+2,500
+3,000
+3,500
+Jun-22
+Sep-22
+Dic-22
+Mar-23
+Jun-23
+Sep-23
+Dic-23
+Mar-24
+Jun-24
+Sep-24
+Dic-24
+Mar-25
+Jun-25
+CR2
+CR5IHH
+1,765
+2,512
+1,660
+1,947
+0
+500
+1,000
+1,500
+2,000
+2,500
+3,000
+Personales Nómina Automotriz Tarjetas
+de Crédito
+PAGE 9
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 9 
+de uso.20 Sin embargo, es posible llevar a cabo algunas comparaciones a través de la exclusión de 
+ciertas tarjetas para conformar lo que en este reporte se denomina la cartera comparable. En la 
+siguiente sección se explica la manera en que se construye dicha cartera, que es el concepto en el 
+que se basa el resto del reporte. 
+3.1     Conformación de la cartera comparable 
+Para construir la cartera comparable se excluyen de la cartera total las siguientes tarjetas :21 
+• Las que hayan sido otorgadas al personal empleado o a la clientela que tenga relación con 
+la institución emisora, porque no se ofrecen en los mismos términos que los productos 
+dirigidos al público en general. 
+• Las pertenecientes a clientela atrasada o morosa, o cuya deuda haya sido reestructurada, 
+porque los términos originales pudieron haberse alterado y, por lo tanto, no corresponder 
+a los términos de las tarjetas que se ofrecen en el mercado. 
+• Las que solo pueden utilizarse en comercios específicos , porque el reporte se centra en 
+tarjetas de aceptación generalizada. 
+• Las tarjetas empresariales, porque el objetivo del reporte es analizar las condiciones en las 
+que se otorgan tarjetas a personas físicas. 
+• Las tarjetas que no fueron utilizadas en el periodo analizado (junio 2025). 
+ 
+Adicionalmente, se excluyen de los cuadros comparativos a aquellas instituciones reguladas que 
+tienen una participación menor al 0.05 por ciento del número total de tarjetas de crédito, porque 
+su información suele ser muy variable.22  
+3.2     Características de la cartera comparable de tarjetas de crédito 
+En esta sección se analizan indicadores agregados de la cartera comparable de tarjetas de crédito 
+construida conforme a los criterios presentados en la sección anterior. Se utilizan dos clasificaciones 
+principales: a) el tipo de tarjeta (Clásicas, Oro, Platino y Básicas 23); y b) la toma de promociones (a 
+meses con intereses, a meses sin intereses, y sin promociones) . Para cada una de estas 
+ 
+20 Entre los beneficios que ofrecen las tarjetas de crédito, se pueden mencionar: devolución de un porcentaje determina do 
+de las compras realiza das en el periodo, acumulación de puntos para cambiarlos por artículos diversos, pagos 
+automáticos a meses sin intereses, servicios de concierge , millas y seguros para viajes, servicios de transporte, etc.  
+21 En el apéndice metodológico se describen en mayor detalle los criterios seguidos para conformar el universo de  tarjeta s 
+de crédito que aquí se analizan.  
+22 Para más información revisar el Apéndice, en la sección final de este reporte.  
+23 Las tarjetas Básica s fueron introducidas al mercado en el 2010 y, de acuerdo con el artículo 48 Bis 2 de la Ley de 
+Instituciones de Crédito, su finalidad es, únicamente, la adquisición de bienes y servicios. Estas tarjetas tienen las 
+siguientes características:  
+I. Su límite de crédito será de hasta doscientas veces el salario mínimo general diario vigente en el Distrito Federal ; 
+II.    Estarán exentos de comisión por anualidad o cualquier otro concepto; y  
+III. Las instituciones no estarán obligadas a incorporar atributos adicionales a l a línea de crédito de dicho producto 
+básico.  
+PAGE 10
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 10 
+clasificaciones, se hace una distinción respecto al comportamiento de repago de la clientela, entre 
+totalera24 y no-totalera.  
+En junio de 202 5, la cartera comparable de tod a la clientela, totaler a y no -totalera, estuvo 
+conformada por 26.5 millones de tarjetas de crédito . Esta presentó un saldo de 556.1 miles de 
+millones de pesos. De estas tarjetas, el 57.9 por ciento correspondió a la clientela totalera, que es 
+la que cubre su deuda al cierre del mes por lo que no paga intereses y el 42.1 por ciento a la clientela 
+no-totalera, que es la que acarrea una deuda, por lo que paga intereses a la institución emisora de 
+la tarjeta de crédito (Gráfica 4a).25 
+De la clientela no-totalera que en junio de 2025 efectuó, al menos, el pago mínimo exigido, el 25.5 
+por ciento realizó el pago mínimo exigido por la institución financiera que le otorgó la tarjeta de 
+crédito y el 74.5 por ciento efectuó un pago mayor al pago mínimo exigido en el periodo (Gráfica 
+4b).26 
+Gráfica 4 
+a. Composición de la totalidad de la 
+clientela: totalera y no-totalera 
+b. Clientela no-totalera por su tipo 
+de pago al final del periodo 
+  
+* Se considera que una tarjeta es pagadora del pago mínimo exigido si su diferencia entre el pago realizado y el pago mínimo exigido 
+es mayor o igual a cero y menor o igual al 5 por ciento del pago mínimo exigido. 
+ 
+La Gráfica 5 muestra al pago mínimo como proporción del saldo total, para las tarjetas 
+correspondientes a la clientela no-totalera,27 tanto para junio de 2025, como para junio de 2024. Se 
+puede observar que el comportamiento del indicador es muy similar para ambos años. En junio de 
+2025, el 90.0 por ciento de las tarjetas mostró un pago mínimo como proporción del saldo total 
+menor o igual a 15 por ciento, mientras que para junio de 2024 el porcentaje con saldo menor al 15 
+ 
+24 La cliente la totalera es aquella que, en el periodo considerado, no gener ó intereses a tasa ordinaria ni a tasa preferencia l. 
+25 Cuando se hace referencia a cliente la totalera y no-totaler a o a clientela no-totaler a, sin especificar alguna característica , 
+las promociones se encuentran incluidas en los indicadores mostrados por tipo de cliente la. Los indicadores de clientela 
+totaler a siempre incluirán el saldo de las promociones de meses sin intereses. Cuando los indicadores mostrados para 
+cliente la totaler a y no -totaler a y para cliente la no-totaler a no incluyan el saldo de promociones, se hará la nota 
+aclaratoria pertinente.   
+26 Del total de la clientela no -totalera, los porcentajes son: el 24.2  por ciento pagó el mínimo exigido, el 70.8  por ciento 
+pagó más que el mínimo exigido y el 5.0 por ciento no efectuó el pago mínimo exigido.  
+27 En este análisis se eliminaron las tarjetas co n saldo total menor o igual a 500 pesos para excluir, en cierta medida , el 
+efecto de los saldos bajos y los límites de crédito altos que llevan a pagos mínimos casi iguales al saldo , como se explica 
+en la siguiente nota al pie . 
+
+PAGE 11
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 11 
+por ciento fue de 88.9 por ciento. Por otro lado, en junio de 2025, el 0.5 por ciento de las tarjetas 
+presentó un pago mínimo como proporción del saldo total de más del 90 por ciento ; en junio de 
+2024, dicho porcentaje fue de 0.6 por ciento. La característica principal de las tarjetas para las que 
+el pago mínimo representa una proporción elevada del saldo total es  que poseen saldos bajos en 
+comparación con el límite de crédito asociado.28 
+Gráfica 5 
+Pago mínimo como proporción del saldo total para la clientela no-totalera 
+ 
+ 
+Fuente: Gráfica elaborada con datos proporcionados por las instituciones de banca múltiple y sofomes reguladas, cifras sujetas 
+a revisión.  
+Nota: Se eliminaron las tarjetas con saldo total menor o igual a 500 pesos. 
+ 
+28 De acuerdo con la Circular  34/2010 Reglas de tarjetas de crédito  en la sección 4 Pago mínimo , los numerales 4.1 y 4.2 
+establecen lo siguiente:  
+“4.1 El Pago Mínimo será el monto que resulte mayor conforme a los incisos siguientes:  
+a) La suma de: i) 1.5 por ciento del saldo insoluto de la parte revolvente de la línea  de crédito al corte del periodo, 
+sin tomar en cuenta los intereses del periodo ni  el impuesto al valor agregado (I.V.A.), m ás ii) los referidos interes es 
+y el I.V.A., y 
+b) El 1.25 por ciento del límite de la líne a de crédito. 
+En el evento de que el Pago Mínimo sea mayor que el saldo insoluto de la parte  revolvente de la línea de crédito a l 
+corte del periodo, las Emisoras deberán cobrar este último.  
+4.2 La Emisora podrá determinar libremente el importe del Pago Mín imo, siempre y  cuando dicho importe sea mayor a l 
+que corresponda conforme a lo establecido en el  numeral 4.1 de las presentes Reglas. ” 
+
+PAGE 12
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 12 
+Para el total de  tarjetas que conformaron la cartera comparable ( 26.5 millones de tarjetas de 
+crédito), la Tasa Efectiva Promedio Ponderado por saldo (TEPP)29 fue de 23.9 por ciento (columnas 
+de clientela totalera y no-totalera del Cuadro 1); la TEPP de las tarjetas Plati no correspondiente a 
+toda la clientela fue de 18.8 por ciento, 7.0 puntos porcentuales menor que la de las tarjetas Clásicas 
+de toda la clientela, que fue de 25.8 por ciento. Si bien la diferencia entre la TEPP de las tarjetas 
+Platino y la de las Básicas es mayor que la observada entre las tarjetas Platino y Clásicas, las tarjetas 
+básicas no tuvieron relevancia ni en número ni en saldo. La composición de tarjetas por tipo reflejó 
+que las Clásicas representa ron el 57.3 por ciento del número de tarjetas  y su participación en el 
+saldo fue de 38.1 por ciento; en contr aste, las tarjetas de crédito Platino representa ron 9.4 por 
+ciento del número de tarjetas, con una participación del 25.5 por ciento del saldo total.  
+Cuadro 1 
+Indicadores de la cartera comparable de tarjetas de crédito a junio de 2025: Indicadores por tipo de tarjeta  
+ 
+ 
+Nota: Las tarjetas Básicas constituyen el 0.06% de la totalidad de tarjetas vigentes a junio de 2025, por lo que se consideran no representativas para 
+los fines de este reporte. 
+Fuente: Cuadro elaborado con datos proporcionados por las instituciones de banca múltiple y sofomes reguladas, cifras sujetas a revisión. 
+ 
+El análisis  de la clientela no-totalera (bloque del lado derecho  del Cuadro 1) es particularmente 
+relevante porque esta clientela es la que efectivamente paga intereses. En junio de 2025, la cartera 
+comparable de la clientela no-totalera estuvo conformada por 11.2 millones de tarjetas con un saldo 
+de crédito de 357.7 miles de millones de pesos, que representaron el 42.1 por ciento del número 
+total de tarjetas y el 64.3 por ciento del saldo de la cartera comparable total. La composición de la 
+cartera por clase de tarjeta fue  similar para la clientela totalera y la no-totalera. La TEPP de la 
+clientela no-totalera fue de 37.1 por ciento, 13.2 puntos porcentuales más alta que la del total de la 
+clientela; este efecto provino de que l a clientela totalera no pag ó intereses, lo que le dio como 
+resultado una tasa de interés efectiva nula. La diferencia en TEPP entre las tarjetas Clásicas y Platino 
+en el grupo de clientela no-totalera fue de 13.6 puntos porcentuales. 
+Las promociones a meses, con y sin intereses, son uno de los principales elementos para estimular 
+la venta de bienes y servicios a través del pago con tarjeta de crédito. A junio de 2025, el 54.4 por 
+ 
+29 La tasa efectiva se obtiene de anualizar el cociente de los intereses generados en el per iodo entre el saldo 
+correspond iente de cada tarjeta. Para obtener la Tasa Efectiva Promedio Ponderad o por saldo , se multiplica la tasa 
+efectiva de cada tarjeta por su participación en el saldo total y se agrega a través de todas las tarjetas (ver el Apéndice 
+para mayor detalle).  
+Número de 
+tarjetas
+Saldo de 
+crédito 
+otorgado 
+(millones 
+de pesos)
+Tasa 
+Efectiva 
+Promedio 
+Ponderado 
+(%)
+Límite de 
+crédito 
+promedio
+Anualidad 
+promedio
+Número de 
+tarjetas
+Saldo de 
+crédito 
+otorgado 
+(millones 
+de pesos)
+Tasa 
+Efectiva 
+Promedio 
+Ponderado 
+(%)
+Límite de 
+crédito 
+promedio
+Anualidad 
+promedio
+Total 26,517,380 556,086 23.9 69,289 567 11,160,523 357,686 37.1 58,363 563
+    Clásica 15,191,926 211,991 25.8 42,715 415 6,824,323 132,289 41.4 34,425 398
+    Oro 8,814,807 202,482 25.4 76,899 525 3,396,628 129,549 39.7 67,826 569
+    Plátino 2,494,335 141,526 18.8 204,621 1,646 932,422 95,792 27.8 199,458 1,748
+    Básica 16,312 87 36.1 11,713 0 7,150 56 56.0 11,219 0
+Clientela totalera y no-totalera Clientela no-totalera
+PAGE 13
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 13 
+ciento del total de tarjetas incluidas en la cartera comparable tomaron promociones bajo estos 
+programas; el saldo usado para dichas compras representó el 50.8 por ciento del saldo total de 
+tarjetas (Cuadro 2, saldo de promociones sin intereses más saldo de promociones con intereses). 
+La mitad superior del Cuadro 2 presenta información referente a la toma de promociones, ya sea a 
+meses sin intereses o con intereses a tasas preferenciales, que hace el total de la clientela (totalera 
+y no-totalera); en él se observa que el 27.2 por ciento del saldo de crédito de las tarjetas de est a 
+clientela fue contratado a meses sin intereses; el 23.6 por ciento mediante promociones con tasa 
+de interés preferencial y el 49.2 por ciento restante, sin promoción alguna. La mit ad inferior del 
+Cuadro 2 se refiere a la toma de promociones de l a clientela no-totalera, que es la que sí paga 
+intereses; el 12.7 por ciento del saldo de l a clientela no-totalera fue otorgado mediante 
+promociones a meses sin intereses, el 35.4 por ciento mediante promociones con tasa de interés 
+preferencial y el restante 51.9 por ciento fue concedido sin promoción alguna. Estos datos indican 
+que la clientela que paga intereses utiliza, en menor medida, las promociones a meses sin intereses, 
+que el total de la clientela. De l a clientela que tom ó promociones a meses sin intereses, la 
+proporción del saldo que la clientela no-totalera destinó a este tipo de compras (22.9 por ciento) es 
+menor que para el total de la clientela (41.2 por ciento). 
+Cuadro 2 
+Indicadores de la cartera comparable de tarjetas de crédito a junio de 2025: contratación de 
+promociones30 
+ 
+Fuente: Cuadro elaborado con datos proporcionados por las instituciones de banca múltiple y sofomes reguladas, cifras sujetas a revisión. 
+ 
+ 
+30 Para la elaboración del Cuadro 2 se segmentó el universo de tarjetas en dos grandes grupos: las tarjetas de la clientela 
+que tom ó promociones a meses sin intereses y las tarjetas de l a cliente la que no tom ó promociones a meses sin 
+intereses. Pa ra cada uno de estos grupos se calcularon los distintos tipos de saldo que se muestran en las columnas que 
+componen el cuadro.  
+Saldo a tasa 
+normal (tasa 
+de contrato)
+Saldo de 
+promociones 
+sin intereses
+Saldo de 
+promociones 
+con intereses
+Total
+Total de tarjetas 26,517,380 556,086 49.2 27.2 23.6 100
+Tarjetas que 
+tomaron 
+promociones a 
+meses sin intereses
+12,705,888 367,411 40.4 41.2 18.4 100
+Tarjetas que no 
+tomaron 
+promociones a 
+meses sin intereses
+13,811,492 188,675 66.3 0.0 33.7 100
+Total de tarjetas 11,160,523 357,686 51.9 12.7 35.4 100
+Tarjetas que 
+tomaron 
+promociones a 
+meses sin intereses
+4,370,423 198,210 43.8 22.9 33.3 100
+Tarjetas que no 
+tomaron 
+promociones a 
+meses sin intereses
+6,790,100 159,476 62.0 0.0 38.0 100
+Distintos programas de compras
+Total de clientela 
+(clientela totalera y 
+no-totalera)
+Clientela no-
+totalera
+Saldo de 
+crédito 
+otorgado 
+(millones de 
+pesos)
+Número de 
+tarjetas
+Composición del saldo de crédito otorgado (%)
+PAGE 14
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 14 
+En junio de 2025, la TEPP de las tarjetas de crédito para el total de la clientela (clientela totalera y 
+no-totalera) fue de 23.9 por ciento, 70 puntos base menor a la observada en junio de 2024 (24.6 por 
+ciento), representando una caída de 2.8 por ciento. La mitad del saldo se otorgó a tasas menores a 
+19.9 por ciento en junio de 2025, por debajo de junio de 2024, cuando la mitad del saldo se otorgó 
+a tasas menores a 20.7 por ciento (Cuadro 3). 
+Cuadro 3 
+Estadísticas básicas para la cartera comparable del total de la clientela (totalera y no-
+totalera) 
+ 
+Fuente: Cuadro elaborado con datos proporcionados por las instituciones de banca múltiple y sofomes reguladas, cifras sujetas a 
+revisión. 
+La distribución de la cartera comparable por nivel de TEPP para la clientela no-totalera en junio de 
+2025 reflejó que las tasas de interés son muy variadas  entre instituciones. El 28.7 por ciento del 
+saldo de la cartera comparable se otorgó a tasas mayores o igual al 50 por ciento en junio de 2025 
+(Gráficas 6 y 7).  
+  
+Estadísticas Básicas Datos a junio de 
+2024
+Datos a junio de 
+2025
+Número de tarjetas (miles) 24,581 26,517
+Saldo de crédito otorgado (millones de pesos) 497,509 556,086
+Tasa efectiva promedio ponderada por saldo (%) 24.6 23.9
+Tasa efectiva mediana de la distribución del saldo (%) 20.7 19.9
+PAGE 15
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 15 
+Gráfica 6 
+Distribución porcentual del saldo de crédito otorgado por tasa de interés efectiva para 
+clientela no-totalera 
+  
+ 
+Gráfica 7 
+Distribución acumulada del saldo de crédito otorgado por tasa de interés efectiva para 
+clientela no-totalera 
+ 
+                         Tasa efectiva promedio ponderado de clientela no-totalera en junio de 2024. 
+                         Tasa efectiva promedio ponderado de clientela no-totalera en junio de 2025. 
+Fuente: Gráficas elaboradas con datos proporcionados por las instituciones de banca múltiple y sofomes reguladas , cifras sujetas a 
+revisión. La distribución del saldo corresponde, únicamente, a clientela no-totalera. 
+
+PAGE 16
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 16 
+Desde octubre de 2020 a febrero de 2022, la TEPP del total de la clientela mostró una tendencia 
+descendente, alcanzando en este último mes un valor de 19.9 por ciento; a partir de abril de 2022 
+la TEPP del total de la clientela exhibió un comportamiento al alza para ubicarse en 24.9 por ciento 
+en octubre de 2024, si bien en junio de 2025, la TEPP del total de la clientela volvió a bajar y se situó 
+en 23.9 por ciento. 
+La TEPP de la clientela no-totalera mostró un comportamiento semejante al de la TEPP del total de 
+la clientela: a partir de octubre de 2020, comenzó a descender ligeramente, hasta ubicarse en 32.8 
+por ciento en febrero de 2022. Posteriormente, empezó a aumentar hasta llegar a 38.1 por ciento 
+en junio de 2024, con datos a junio de 2025 esta tasa mostró un ligero descenso, al situarse en 37.1 
+por ciento. 
+Por último, la TEPP de la clientela no-totalera sin promociones es la más elevada de las tasas 
+efectivas y, a partir de abril de 2021 , ha presentado una tendencia ascendente hasta ubicar se en 
+54.4 por ciento en octubre de 2023. A partir de entonces se ha mantenido estable y en junio de 
+2025 mostró una moderada disminución, ubicándose en 52.7 por ciento (Gráfica 8). 
+Gráfica 8 
+Evolución de diferentes tasas de interés efectivas31  
+  
+ 
+Fuente: Gráfica elaborada con datos proporcionados por las instituciones de banca múltiple y sofomes reguladas, cifras sujetas a revisión . 
+ 
+31 En la sección 5.2 del Apéndice se explican a mayor detalle las tasas mostradas en la Gráfica 8. 
+
+PAGE 17
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 17 
+La tasa efectiva para la clientela no-totalera tiene una relación negativa con el límite de crédito: por 
+ejemplo, las tarjetas con límite de crédito de hasta 5 mil pesos registraron una TEPP de 49.2 por 
+ciento, mientras que las de más de 500 mil pesos tuvieron una TEPP de 24.5 por ciento. Respecto a 
+la distribución del número y saldo de las tarjetas de acuerdo con el límite de crédito, las tarjetas con 
+límite de hasta 100 mil pesos representaron el 84.9 por ciento del número total de tarjetas y el 51.7 
+por cie nto del saldo; en contraste,  las tarjetas con límite de crédito mayor a 100 mil pesos 
+concentraron únicamente 15.1 por ciento del número de tarjetas, pero el 48.3 por ciento del saldo 
+(Gráfica 9). 
+Gráfica 9 
+Distribución de la Tasa Efectiva Promedio Ponderado por saldo, número de tarjetas y 
+saldo, conforme al límite de crédito para la clientela no-totalera 
+  
+Fuente: Gráfica e laborada con datos proporcionados por las instituciones de banca múltiple  y sofomes reguladas , cifras sujetas a 
+revisión. 
+ 
+ 
+
+PAGE 18
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 18 
+ 3.3    Tabulados comparativos de las características de los créditos entre 
+instituciones, por comportamiento de pago y por tipo de tarjeta 
+a. Información por comportamiento de pago de la clientela, por institución, para el total de 
+la clientela y para la clientela no-totalera 
+En esta  sección se presenta información de la cartera comparable a nivel de instituciones 
+intermediarias individuales,32 tanto del número de tarjetas  como del saldo de crédito y niveles de 
+tasas . Primero, se muestra información para la totalidad de la clientela y, posteriormente, para la 
+clientela no-totalera. En los cuadros se reportan por separado  las instituciones que tienen menos 
+de 100 mil tarjetas totales, que representan menos del 1.0 por ciento de la cartera total. 
+i. Total de clientela (totalera y no-totalera) 
+La información se presenta en el Cuadro 4, en el cual se observa lo siguiente: 
+• De junio de 2024 a junio de 2025, la TEPP de la cartera comparable disminuyó 70 puntos 
+base, pasando de 24.6 a 23.9 por ciento, una reducción del 2.8 por ciento. De entre las 
+instituciones con más de 100 mil tarjetas , las que registraron los mayores descensos en su 
+TEPP en junio de 2025 fueron BanCoppel (-840 puntos base), Banorte (-260 puntos base) e 
+Invex (-190 puntos base). La única institución que mostró un aumento en su TEPP en junio 
+de 2025 fue HSBC (80 puntos base). 
+• Durante el mismo periodo, el número de tarjetas incluidas en la cartera comparable 
+aumentó 7.9 por ciento; por su parte, el saldo de crédito de dichas tarjeta s creció 7.1 por 
+ciento en términos reales.33 
+• En junio de 2025, las tres instituciones con más de 100 mil tarjetas que presentaron la TEPP 
+más baja fueron Invex (13.5 por ciento), Banregio (16.9 por ciento) y Banamex (19.0 por 
+ciento). 
+  
+ 
+32 Para fines de este reporte, en junio de 2025  y junio de 2024 se consolidó la información de Banco Invex (Banca Múltiple) 
+con Invex Consumo (Sofom E. R.).  
+33 La tasa de inflación observada en el periodo de junio de 2024  a junio de 2025  fue de 4.3 por ciento.  
+PAGE 19
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 19 
+Cuadro 4 
+Información básica para la clientela totalera y no-totalera 
+  
+Notas: Las instituciones están ordenadas respecto a la tasa efectiva promedio ponderado por saldo en junio de 
+2025. N. A.: No Aplica. 
+Los datos del Sistema incluyen a las instituciones que se eliminaron del cuadro por no tener, al menos, el 0.05 por 
+ciento del total de tarjetas. Para más información, ver 5.3 Criterios de inclusión de instituciones. 
+Fuente: Cuadro elaborado con datos proporcionados por las instituciones de banca múltiple y sofomes reguladas, 
+cifras sujetas a revisión. 
+ 
+ii. Clientela no-totalera 
+La información se presenta en el Cuadro 5, donde se observa lo siguiente: 
+• De junio de 2024 a junio de 2025, la TEPP de la clientela no-totalera disminuyó 100 puntos 
+base pasando de 38.1 por ciento a 37.1 por ciento en la última fecha , equivalente a una 
+caída de 2.6 por ciento. 
+• El número de tarjetas  de la clientela no-totalera aumentó 6.5 por ciento en el periodo de 
+junio de 2024 a junio de 2025 y el saldo de crédito lo hizo en 6.8 por ciento en términos 
+reales durante el mismo lapso. 
+• En junio de 2025, las tres instituciones con más de 100 mil tarjetas totales que presentaron 
+la TEPP más baja fueron Invex (29.2 por ciento), Banregio (32.4 por ciento) y HSBC (34.6 por 
+ciento). 
+• En junio de 2025, las instituciones con más de 100 mil tarjetas que presentaron los mayores 
+descensos en su TEPP fueron BanCoppel (-680 puntos base), Banorte (-320 puntos base) e 
+Invex (-300 puntos base) . Las instituciones con más de 100 mil tarjetas totales que 
+mostraron los mayores incrementos fueron Banregio (340 puntos base), HSBC (130 puntos 
+base) y BBVA (10 puntos base). 
+Jun-24 Jun-25 Jun-24 Jun-25 Jun-24 Jun-25
+Sistema 24,581 26,517 497,509 556,086 24.6 23.9
+Invex 812 985 20,849 26,401 15.4 13.5
+Banregio 273 264 5,320 4,902 18.3 16.9
+Banamex 5,240 5,932 129,472 149,247 19.0 19.0
+Santander 3,409 3,435 88,028 92,583 22.8 21.8
+Inbursa 1,022 1,013 13,859 15,419 23.2 22.7
+HSBC 1,865 1,793 35,356 36,968 22.8 23.6
+Banorte 2,070 2,327 50,678 60,076 28.7 26.1
+Scotiabank 399 418 10,003 11,757 29.9 28.2
+BBVA 7,243 8,165 123,614 137,307 29.1 29.1
+Banco Azteca 893 748 7,976 6,472 33.0 31.7
+BanCoppel 1,166 1,181 9,014 11,090 58.6 50.2
+Ualá 42 95 110 298 21.4 18.3
+Banco del Bajío 75 82 2,412 2,672 14.0 18.6
+Banca Afirme 65 71 735 783 52.4 55.1
+Número de tarjetas 
+(miles)
+Tasa efectiva 
+promedio ponderado 
+por saldo (%)
+Instituciones con menos de cien mil tarjetas totales
+Saldo de crédito 
+otorgado (millones de 
+pesos)
+PAGE 20
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 20 
+Cuadro 5 
+Información básica para la clientela no-totalera 
+  
+Notas: Las instituciones están ordenadas respecto a la tasa efectiva promedio ponderado por saldo en junio de 2025. 
+N. A.: No Aplica. 
+Los datos del Sistema incluyen a las instituciones que se eliminaron del cuadro por no tener, al menos, el 0.05 por 
+ciento del total de tarjetas. Para más información, ver 5.3 Criterios de inclusión de instituciones. 
+Fuente: Cuadro elaborado con datos proporcionados por las instituciones de banca múltiple y sofomes reguladas, cifras 
+sujetas a revisión. 
+La competencia en tarjetas de crédito ocurre, en buena medida, a través del otorgamiento de 
+promociones por compras a meses sin intereses o a tasa preferenc ial; sin embargo, además de la 
+oferta de las instituciones, para que las promociones efectivamente ocurran, l a clientela debe 
+decidir utilizarlas. Esta consideración es importante porque cuando las personas usuarias contratan 
+una tarjeta no necesariamente saben de antemano si van a realizar compras a través de 
+promociones. Al respecto, en el Cuadro 6 se presenta la estructura del saldo y de las tasas de interés 
+efectivas para la clientela no-totalera de acuerdo con el otorgamiento de dichas promociones: 
+ 
+• La TEPP sin promociones de la clientela no-totalera fue, en junio de 2025, de 52.7 por ciento 
+y la TEPP de promociones a tasa preferencial fue de 27.6 por ciento. 
+• Entre las instituciones con más de 100 mil tarjetas totales, Banregio (34.4 por ciento), 
+Banamex (47.4 por ciento) e Invex (49.3 por ciento) fueron las que ofrecieron la TEPP sin 
+promociones más baja a su clientela no-totalera (columna 5, de izquierda a derecha). 
+• Las instituciones que ofrecieron una mayor proporción de su saldo a compras a meses sin 
+intereses (columna 4, de izquierda a derecha ) fueron Invex (30.1 por ciento del saldo) , 
+Banamex (15.8 por ciento) y Scotiabank (13.3 por ciento del saldo). 
+• Las instituciones con más de 100 mil tarjetas y las tasas preferenciales más atractivas 
+(columna 6) fueron Banorte (20.0 por ciento), Scotiabank (23.6 por ciento) e Inbursa (24.5 
+por ciento). 
+Jun-24 Jun-25 Jun-24 Jun-25 Jun-24 Jun-25
+Sistema 10,479 11,161 321,147 357,686 38.1 37.1
+Invex 222 257 9,960 12,200 32.2 29.2
+Banregio 105 75 3,349 2,550 29.0 32.4
+HSBC 616 700 24,179 25,279 33.3 34.6
+Banamex 1,955 2,217 69,355 81,391 35.6 34.9
+Banorte 1,034 1,163 36,774 43,187 39.6 36.4
+BBVA 3,408 3,760 97,382 108,209 36.9 37.0
+Santander 1,175 1,078 52,507 53,939 38.1 37.3
+Scotiabank 176 176 6,414 7,370 46.6 45.0
+Inbursa 272 254 6,780 7,419 47.4 47.2
+BanCoppel 1,131 1,134 8,915 10,634 59.2 52.4
+Banco Azteca 326 266 3,954 3,141 66.6 65.3
+Banco del Bajío 24 32 838 1,485 40.2 33.6
+Ualá 13 24 54 111 43.7 49.4
+Banca Afirme 23 24 609 659 63.3 65.5
+Número de tarjetas 
+(miles)
+Tasa efectiva 
+promedio ponderado 
+por saldo (%)
+Instituciones con menos de cien mil tarjetas totales
+Saldo de crédito 
+otorgado (millones de 
+pesos)
+PAGE 21
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 21 
+Cuadro 6 
+Estructura del saldo y tasas de interés efectivas para la clientela no-totalera de acuerdo 
+al otorgamiento de promociones (datos a junio de 2025) 
+ 
+Notas: Las promociones a tasa preferencial son aqu ellas otorgadas a una tasa menor a la ordinaria, pero mayor que cero. La tasa 
+asociada a las promociones a meses sin intereses es cero . Los datos del Sistema incluyen a las instituciones que se eliminaron del 
+cuadro por no tener, al menos, el 0.05 por ciento del total de tarjetas.  Para más información, ver 5.3 Criterios de inclusión de 
+instituciones. Las instituciones están ordenad as respecto a la tasa efectiva promedio ponderado por saldo asociada al saldo sin 
+promociones en junio de 2025. N. A.: No Aplica. La suma de las partes puede no coincidir con el total debido al redondeo. 
+Fuente: Cuadro elaborado con datos proporcionados por las instituciones de banca múltiple, cifras sujetas a revisión.  
+ 
+  
+Sin promociones 
+(%)
+Con 
+promociones a 
+tasa 
+preferencial (%)
+Con 
+promociones sin 
+intereses (%)
+Sin promociones 
+(%)
+Con 
+promociones a 
+tasa 
+preferencial (%)
+Sistema 51.9 35.4 12.7 52.7 27.6
+Banregio 94.2 0.0 5.8 34.4 N.A.
+Banamex 58.8 25.3 15.8 47.4 27.8
+Invex 37.6 32.2 30.1 49.3 33.1
+HSBC 36.3 53.3 10.4 50.7 30.3
+Banorte 59.6 29.5 10.9 51.1 20.0
+Inbursa 86.0 4.7 9.3 53.5 24.5
+BBVA 46.0 41.1 12.9 53.8 29.7
+Scotiabank 71.9 14.8 13.3 57.8 23.6
+BanCoppel 87.7 0.3 12.0 59.7 N.A.
+Santander 38.0 54.7 7.3 61.1 25.8
+Banco Azteca 90.7 0.0 9.3 72.0 N.A.
+Banco del Bajío 73.7 14.9 11.4 42.0 17.4
+Ualá 99.8 0.0 0.2 49.5 N.A.
+Banca Afirme 89.4 4.8 5.8 72.3 18.3
+Participación del saldo de crédito otorgado: Tasa efectiva promedio 
+ponderado asociada al saldo:
+Instituciones con menos de cien mil tarjetas totales
+PAGE 22
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 22 
+De junio de 2024 a junio de 2025, la participación del número de tarjetas de la clientela no-totalera 
+en el número total de tarjetas disminuyó de 42.6 a 42.1 por ciento; este hecho representó una 
+reducción de 64.6 a 64.3 por ciento en el porcentaje del total del saldo de crédito asociado a dichas 
+tarjetas (Cuadro 7). 
+Cuadro 7 
+Porcentajes del saldo de crédito otorgado y del número de tarjetas, para la clientela no-
+totalera 
+  
+Notas: Las instituciones están ordenad as respecto a la TEPP de l a clientela no-
+totalera en junio de 2025. N. A.: No Aplica.  
+Los datos del Sistema incluyen a las instituciones que se eliminaron del cuadro por 
+no tener, al menos, el 0.05 por ciento del total de tarjetas.  Para más información, 
+ver 5.3 Criterios de inclusión de instituciones. 
+Fuente: Cuadro elaborado con datos proporcionados por las instituciones de banca 
+múltiple y sofomes reguladas, cifras sujetas a revisión. 
+ 
+ 
+  
+Jun-24 Jun-25 Jun-24 Jun-25
+Sistema 64.6 64.3 42.6 42.1
+Invex 47.8 46.2 27.3 26.0
+Banregio 63.0 52.0 38.3 28.4
+HSBC 68.4 68.4 33.0 39.0
+Banamex 53.6 54.5 37.3 37.4
+Banorte 72.6 71.9 50.0 50.0
+BBVA 78.8 78.8 47.1 46.1
+Santander 59.6 58.3 34.5 31.4
+Scotiabank 64.1 62.7 44.0 42.2
+Inburs a 48.9 48.1 26.6 25.1
+BanCoppel 98.9 95.9 97.0 96.0
+Banco Azteca 49.6 48.5 36.5 35.5
+Banco del Bajío 34.8 55.6 31.8 38.7
+Ualá 48.9 37.0 30.3 24.8
+Banca Afirme 82.8 84.1 35.2 33.1
+Participación de la 
+clientela no-totalera 
+(%)
+Participación de la 
+clientela no-totalera 
+(%)
+Instituciones con menos de cien mil tarjetas totales
+Estructura del 
+número de tarjetas:
+Estructura del saldo 
+de crédito otorgado:
+PAGE 23
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 23 
+b. Información por institución y por tipo de tarjeta : Clásicas, Oro y Platino , para tod a la 
+clientela 
+En esta sección se presenta información de la cartera comparable por tipo de tarjeta (Clásicas, Oro, 
+Platino y sus respectivas equivalencias), como número de tarjetas, número de productos  que se 
+ofrecen (a la fecha del reporte), límites de crédito, tasas efectivas y saldos promedio para la clientela 
+totalera y no-totalera.  
+Indicadores por tipo de tarjeta 
+La TEPP de las tarjetas Clásicas p ara toda la clientela fue de 25.8 por ciento en junio de 2025, 50 
+puntos base menor a la registrada  en junio de 2024. En junio de 2025 se ofrecieron en el mercado 
+74 diferentes productos de tarjeta tipo Clásica. El número de tarjetas Clásicas que conformaron la 
+cartera comparable en junio de 2025 fue de 15.2 millones, 9.2 por ciento más que en junio de 2024 
+(Cuadro 8).  
+Por su parte, las instituciones con las tasas de interés más bajas para tarjetas Clásicas en  junio de 
+2025 fueron Invex (13.3 por ciento), Banregio (18.0 por ciento) y Banamex (19.2 por ciento). 
+Cuadro 8 
+Indicadores básicos para tarjetas “Clásicas” o equivalentes, incluyendo a la clientela totalera y 
+no-totalera 
+  
+Notas: Las instituciones están ordenadas respecto a su tasa efectiva promedio ponderado por saldo en junio de 2025. N. A.: No Aplica. 
+Los datos del Sistema incluyen a las instituciones que se eliminaron del cuadro por no tener, al menos, el 0.05 por ciento del total de tarjetas . 
+Para más información, ver 5.3 Criterios de inclusión de instituciones. 
+Fuente: Cuadro elaborado con datos proporcionados por las instituciones de crédito y sofomes reguladas , cifras sujetas a revisión. 
+Jun-24 Jun-25 Jun-24 Jun-25 Jun-24 Jun-25 Jun-24 Jun-25 Jun-24 Jun-25
+Sistema 13,906 15,192 77 74 41 43 26.3 25.8 13.5 14.0
+Invex 321 434 7 7 67 64 15.1 13.3 21.0 21.6
+Banregio 188 169 3 3 49 54 18.6 18.0 16.1 14.3
+Banamex 3,821 4,424 17 16 57 58 18.8 19.2 18.7 19.1
+Santander 367 251 3 2 49 62 23.8 22.2 22.2 25.9
+Inbursa 835 801 8 8 36 40 22.9 22.5 11.2 12.3
+HSBC 1,403 1,371 5 5 36 42 25.6 26.3 13.5 14.9
+BBVA 4,560 5,184 15 15 35 35 32.6 32.9 10.2 10.1
+Banorte 955 1,048 6 6 30 29 34.8 33.5 10.7 10.5
+Scotiabank 206 207 5 5 70 79 35.4 34.2 16.3 18.1
+BanCoppel 1,139 1,134 1 1 15 16 58.9 50.1 7.6 9.2
+Banco Azteca 0 0 2 1 13 21 31.8 N.A. 0.1 0.0
+Ualá 42 95 1 1 3 3 21.4 18.3 2.6 3.1
+Banco del Bajío 42 45 2 2 39 40 20.8 20.8 18.0 19.3
+Banca Afirme 27 29 2 2 39 44 55.0 56.3 9.8 9.8
+Número de 
+productos
+Instituciones con menos de cien mil tarjetas totales
+Tasa efectiva 
+promedio 
+ponderado por 
+saldo (%)
+Saldo promedio 
+por tarjeta (miles 
+de pesos)
+Número de 
+tarjetas (miles)
+Límite de 
+crédito 
+promedio (miles 
+de pesos)
+PAGE 24
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 24 
+La TEPP de las tarjetas tipo Oro para toda la clientela se redujo 50 puntos base, pasando de 25.9 por 
+ciento en junio de 2024 a 25.4 por ciento en junio de 2025. El número de tarjetas tipo Oro aumentó 
+5.1 por ciento en el periodo junio 2024 – junio 2025; se ofrecieron 46 productos dentro de este 
+segmento (Cuadro 9). 
+Por otra parte, las instituciones con las tasas de interés más bajas para tarjetas Oro en junio de 2025 
+fueron Invex (12.8 por ciento), Banregio (16.9 por ciento) y Banamex (20.5 por ciento). 
+ 
+Cuadro 9 
+Indicadores básicos para tarjetas “Oro” o equivalentes, incluyendo a la clientela totalera y 
+no-totalera 
+  
+Notas: Las instituciones están ordenadas respecto a su tasa efectiva promedio ponderado por saldo en junio de 2025. 
+Los datos del Sistema incluyen a las instituciones que se eliminaron del cuadro por no tener, al menos, el 0.05 por ciento del total de 
+tarjetas. Para más información, ver 5.3 Criterios de inclusión de instituciones. 
+Fuente: Cuadro elaborado con datos proporcionados por las instituciones de banca múltiple y sofomes reguladas, cifras sujetas a revisión. 
+  
+Jun-24 Jun-25 Jun-24 Jun-25 Jun-24 Jun-25 Jun-24 Jun-25 Jun-24 Jun-25
+Sistema 8,386 8,815 46 46 72 77 25.9 25.4 22.3 23.0
+Invex 75 109 5 6 81 77 15.5 12.8 23.6 22.3
+Banregio 45 51 3 3 50 55 19.2 16.9 15.4 15.6
+Banamex 1,033 1,120 4 5 103 108 20.6 20.5 31.2 32.7
+HSBC 326 283 3 3 76 89 19.8 20.8 27.8 32.1
+Santander 2,794 2,928 6 5 59 64 23.5 22.9 22.1 22.3
+Inbursa 163 187 4 4 65 69 25.6 24.5 20.6 22.8
+BBVA 2,117 2,346 3 3 98 99 29.3 29.2 22.6 22.7
+Banco Azteca 892 748 3 2 16 16 33.1 31.8 8.9 8.6
+Banorte 754 838 8 8 75 72 34.0 32.1 25.0 24.4
+Scotiabank 104 97 2 2 94 104 34.9 34.2 20.7 22.8
+BanCoppel 27 48 1 1 23 30 49.5 53.0 11.6 14.0
+Banco del Bajío 17 19 1 1 86 83 19.8 20.0 34.5 35.5
+Banca Afirme 33 36 3 3 43 46 60.0 63.0 8.2 8.2
+Número de 
+productos
+Instituciones con menos de cien mil tarjetas totales
+Tasa efectiva 
+promedio 
+ponderado por 
+saldo (%)
+Saldo promedio 
+por tarjeta (miles 
+de pesos)
+Número de 
+tarjetas (miles)
+Límite de 
+crédito 
+promedio (miles 
+de pesos)
+PAGE 25
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 25 
+La TEPP de las tarjetas tipo Platino para tod a la clientela retrocedió 110 puntos base de junio de 
+2024 a junio de 2025, pasando de 19.9 a 18.8 por ciento. El número de tarjetas tipo Platino creció 
+9.7 por ciento en ese periodo y se ofrecieron 44 productos Platino (Cuadro 10). 
+ 
+Por su parte, l as instituciones con las tasas de interés más bajas para tarjetas Platino en junio de 
+2025 fueron Banco Azteca (7.7 por ciento), Invex (13.7 por ciento) y Banregio (15.3 por ciento). 
+ 
+Cuadro 10 
+Indicadores básicos para tarjetas “Platino” o equivalentes, incluyendo a la clientela 
+totalera y no-totalera 
+  
+Notas: Las instituciones están ordenadas respecto a su tasa efectiva promedio ponderado por saldo en junio de 2025. 
+Los datos del Sistema incluyen a las instituciones que se eliminaron del cuadro por no tener, al menos, el 0.05 por ciento del total de 
+tarjetas. Para más información, ver 5.3 Criterios de inclusión de instituciones. 
+Fuente: Cuadro elaborado con datos proporcionados por las instituciones de banca múltiple y sofomes reguladas, cifras sujetas a revisión. 
+ 
+  
+Jun-24 Jun-25 Jun-24 Jun-25 Jun-24 Jun-25 Jun-24 Jun-25 Jun-24 Jun-25
+Sistema 2,274 2,494 42 44 195 205 19.9 18.8 54.0 56.7
+Banco Azteca 0.4 0.5 3 3 304 315 8.0 7.7 41.9 58.1
+Invex 415 443 5 6 80 79 15.5 13.7 29.7 33.0
+Banregio 40 43 1 1 152 157 17.3 15.3 40.0 38.8
+Banamex 386 388 3 3 255 284 17.6 16.7 66.5 72.6
+Inbursa 25 25 2 2 135 155 18.5 17.9 46.6 51.5
+Santander 248 255 7 7 182 199 19.8 18.0 73.5 82.1
+Banorte 350 429 7 7 206 215 21.3 19.1 61.6 66.6
+HSBC 136 139 5 5 191 205 19.1 19.8 53.9 53.5
+Scotiabank 85 111 5 5 236 232 23.4 22.1 52.7 52.2
+BBVA 565 635 2 2 236 240 23.1 22.7 51.6 49.8
+Banco del Bajío 16 17 1 2 207 198 6.0 16.1 69.3 66.6
+Banca Afirme 5 5 1 1 122 135 38.5 41.3 39.3 36.1
+Número de 
+productos
+Tasa efectiva 
+promedio 
+ponderado por 
+saldo (%)
+Saldo promedio 
+por tarjeta (miles 
+de pesos)
+Instituciones con menos de cien mil tarjetas totales
+Número de 
+tarjetas (miles)
+Límite de 
+crédito 
+promedio (miles 
+de pesos)
+PAGE 26
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 26 
+4. Información básica por institución intermediaria y d istribución del 
+saldo de crédito otorgado para la clientela no-totalera34 
+Esta sección presenta la distribución del saldo de crédito de la clientela no-totalera de acuerdo con 
+la tasa de interés efectiva, para cada una de las instituciones intermediarias con tarjetas de crédito 
+vigentes en junio de 2025 para todos los tipos de créditos. En las gráficas, las barras azules muestran 
+información correspondiente a la clientela no-totalera; al pie de cada gráfica, se identifica en letras 
+negrillas la fracción del saldo que representó la clientela totalera (que no paga intereses).   
+4.1 Invex 
+Distribución del saldo de crédito otorgado por tasa de interés efectiva 
+a. Distribución porcentual b. Distribución porcentual acumulada 
+  
+              Tasa efectiva promedio ponderado por saldo           Tasa mediana de la distribución del saldo 
+Cliente la totalera: 53.8  por ciento del saldo total  
+ 
+4.2 Banregio 
+Distribución del saldo de crédito otorgado por tasa de interés efectiva 
+c. Distribución porcentual d. Distribución porcentual acumulada 
+  
+              Tasa efectiva promedio ponderado por saldo           Tasa mediana de la distribución del saldo 
+Cliente la totalera: 48.0  por ciento del saldo total  
+Fuente: Gráficas elaboradas con datos proporcionados por las instituciones de banca múltiple y sofomes reguladas , cifras sujetas a 
+revisión. 
+ 
+34 Las instituciones se encuentran ordenadas respecto a la tasa promedio ponderado por saldo de las tarjetas vigentes en 
+junio de 2025  de la cliente la no-totaler a.  Solo se incluyen las instituciones con, al menos, 0.05 por ciento del total de 
+tarjetas de crédito del sistema.  
+
+PAGE 27
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 27 
+4.3 Banco del Bajío 
+Distribución del saldo de crédito otorgado por tasa de interés efectiva 
+a. Distribución porcentual b. Distribución porcentual acumulada 
+  
+              Tasa efectiva promedio ponderado por saldo           Tasa mediana de la distribución del saldo 
+Cliente la totalera: 44.4 por ciento del saldo total  
+4.4 HSBC 
+Distribución del saldo de crédito otorgado por tasa de interés efectiva 
+a. Distribución porcentual b. Distribución porcentual acumulada 
+  
+              Tasa efectiva promedio ponderado por saldo           Tasa mediana de la distribución del saldo 
+Cliente la totalera: 31.6 por ciento del saldo total  
+4.5 Banamex 
+Distribución del saldo de crédito otorgado por tasa de interés efectiva 
+a. Distribución porcentual b. Distribución porcentual acumulada 
+  
+              Tasa efectiva promedio ponderado por saldo           Tasa mediana de la distribución del saldo 
+Cliente la totalera: 45.5 por ciento del saldo total  
+Fuente: Gráficas elaboradas con datos proporcionados por las instituciones de banca múltiple y sofomes reguladas , cifras sujetas a 
+revisión. 
+
+PAGE 28
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 28 
+4.6 Banorte 
+Distribución del saldo de crédito otorgado por tasa de interés efectiva 
+a. Distribución porcentual b. Distribución porcentual acumulada 
+  
+              Tasa efectiva promedio ponderado por saldo           Tasa mediana de la distribución del saldo 
+Cliente la totalera: 28.1 por ciento del saldo total  
+4.7 BBVA  
+Distribución del saldo de crédito otorgado por tasa de interés efectiva 
+a. Distribución porcentual b. Distribución porcentual acumulada 
+  
+              Tasa efectiva promedio ponderado por saldo           Tasa mediana de la distribución del saldo 
+Cliente la totalera: 21.2 por ciento del saldo total  
+4.8 Santander  
+Distribución del saldo de crédito otorgado por tasa de interés efectiva 
+a. Distribución porcentual b. Distribución porcentual acumulada 
+  
+              Tasa efectiva promedio ponderado por saldo            Tasa mediana de la distribución del saldo  
+Cliente la totalera: 41.7 por ciento del saldo total  
+Fuente: Gráficas elaboradas con datos proporcionados por las instituciones de banca múltiple y sofomes reguladas , cifras sujetas a 
+revisión. 
+
+PAGE 29
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 29 
+4.9 Scotiabank  
+Distribución del saldo de crédito otorgado por tasa de interés efectiva 
+a. Distribución porcentual b. Distribución porcentual acumulada 
+  
+              Tasa efectiva promedio ponderado por saldo            Tasa mediana de la distribución del saldo  
+Cliente la totalera: 37.3 por ciento del saldo total  
+4.10 Inbursa  
+Distribución del saldo de crédito otorgado por tasa de interés efectiva 
+a. Distribución porcentual b. Distribución porcentual acumulada 
+  
+                     Tasa efectiva promedio ponderado por saldo                   Tasa mediana de la distribución del saldo  
+Cliente la totalera: 51.9 por ciento del saldo total  
+4.11 Ualá 
+Distribución del saldo de crédito otorgado por tasa de interés efectiva 
+a. Distribución porcentual b. Distribución porcentual acumulada 
+  
+              Tasa efectiva promedio ponderado por saldo            Tasa mediana de la distribución del saldo  
+Cliente la totalera: 63.0 por ciento del saldo total  
+Fuente: Gráficas elaboradas con datos proporcionados por las instituciones de banca múltiple y sofomes reguladas , cifras sujetas a 
+revisión. 
+
+PAGE 30
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 30 
+4.12 BanCoppel 
+Distribución del saldo de crédito otorgado por tasa de interés efectiva 
+a. Distribución porcentual b. Distribución porcentual acumulada 
+  
+              Tasa efectiva promedio ponderado por saldo            Tasa mediana de la distribución del saldo  
+Cliente la totalera: 4.1 por ciento del saldo total  
+4.13 Banco Azteca 
+Distribución del saldo de crédito otorgado por tasa de interés efectiva 
+a. Distribución porcentual b. Distribución porcentual acumulada 
+  
+              Tasa efectiva promedio ponderado por saldo            Tasa mediana de la distribución del saldo  
+Cliente la totalera: 51.5  por ciento del saldo total  
+4.14 Banco Afirme 
+Distribución del saldo de crédito otorgado por tasa de interés efectiva 
+c. Distribución porcentual d. Distribución porcentual acumulada 
+  
+              Tasa efectiva promedio ponderado por saldo            Tasa mediana de la distribución del saldo  
+Clientela totalera: 15.9  por ciento del saldo total  
+Fuente: Gráficas elaboradas con datos proporcionados por las instituciones de banca múltiple y sofomes reguladas, cifras sujetas a 
+revisión. 
+
+PAGE 31
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 31 
+5. Apéndice: Información metodológica 
+5.1 Universo de créditos incluidos en el reporte 
+La información  utilizada para elaborar este reporte corresponde a tarjetas de crédito que 
+cumplieron con las siguientes características: 
+• Fueron otorgadas a personas físicas, es decir, se excluyen las tarjetas empresariales  (se 
+excluyen las tarjetas para personas morales o personas físicas con actividad empresarial). 
+• Son de aceptación generalizada, por lo que se excluyen las tarjetas que s olo pueden 
+utilizarse en comercios específicos (se excluyen las tarjetas de aceptación restringida). 
+• Fueron activas en el periodo anali zado, es decir, tienen un saldo distinto de cero a  tasa 
+normal o promocional en el mes en cuestión (se excluyen las cuentas no activas). 
+• Se encuentran al corriente en sus pagos (se excluye la cartera de l a clientela atrasada o 
+morosa). 
+• Su tasa es menor o igual a 100 por ciento (se excluyen las tarjetas con tasa fuera del límite). 
+• Fueron otorgadas al público en general, de modo que  no se incluyen tarjetas de l 
+funcionariado ni del personal empleado de la institución que las otorga (se excluyen las 
+tarjetas de productos no comparables). 
+• Corresponden a instituciones cuyo número de tarjetas r epresenta, al menos, el 0.05 por 
+ciento del total de las tarjetas de crédito vigentes en junio de 2025. 
+Aplicando los criterios anteriores, d el total de tarjetas de crédito otorgadas por instituciones 
+financieras reguladas que se encontraron en operación en junio de 2025 (35,310,033),35 el número 
+de tarjetas seleccionadas para conformar la cartera comparable  fue 26,517,380, cifra que 
+correspondió a 75.1por ciento del total de observaciones. 
+Cuadro 11 
+Criterios para la definición del universo de tarjetas de crédito analizado 
+  
+ 
+35 Las instituciones de crédito y sociedades de objeto múltiple reguladas reportaron al Banco de México, en el Formula rio 
+de créditos al consumo revolventes (CR), un total de 35,364,558  créditos. Sin embargo, 47,031  de estos  no tenía n 
+asociada una tarjeta de crédito, de forma que se eliminaron del universo total.  
+Filtro 1 - Personas morales 0.0 0.0
+Filtro 2 - Aceptación restringida 0.0 0.0
+Filtro 3 - Cuentas no activas 19.0 0.0
+Filtro 4 - Tarjetas atrasadas 4.8 7.4
+Filtro 5 - Tasa fuera del límite 0.8 0.5
+Filtro 6 - De productos no comparables 0.3 0.1
+Total 24.9 8.1
+Porcentaje 
+excluido del saldo 
+total de créditos
+Porcentaje 
+excluido del 
+númeto total de 
+Criterios para filtrar créditos
+PAGE 32
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 32 
+5.2 Cálculo de tasas de interés 
+Este reporte incluye información de tasas de interés efectivas  anualizadas, comisiones anuales, 
+número de tarjetas de crédito y saldo de crédito otorgado a través de tarjetas. 
+El costo del crédito se mide a través de la tasa de interés efectiva (implícita) (𝑇𝐸𝑗) anual que cobra 
+la institución intermediaria a la persona acreditada 𝑗. La 𝑇𝐸𝑗, se obtiene de dividir los intereses 
+cobrados en el mes (𝑖𝑚𝑗) entre el saldo promedio del crédito (𝑆𝑗) a la fecha de corte del mes. El 
+resultado se multiplica por un factor que resulta de dividir los 360 días del año entre el número de 
+días efectivamente transcurridos (DET) en el mes correspondiente. Así, para la observación 𝑗: 
+𝑇𝐸𝑗 =
+𝑖𝑚𝑗
+𝑆𝑗
+∗ 360
+𝐷𝐸𝑇 
+Con la distribución del saldo de crédito otorgado para cada nivel de tasas, se generan indicadores 
+estadísticos que permiten apreciar las tasas a las que, en promedio, cada institución otorga 
+crédito.36 Estos indicadores son la tasa de interés promedio pon derado por el saldo y la tasa de 
+interés mediana.37 La Tasa de interés Efectiva Promedio Ponderad o por saldo  se obtiene de la 
+siguiente manera: 
+Se define 𝜌𝑗 =
+𝑆𝑗
+∑𝑆𝑗𝑗
+; 
+ 
+𝑇𝐸 𝑝𝑟𝑜𝑚𝑒𝑑𝑖𝑜 𝑝𝑜𝑛𝑑𝑒𝑟𝑎𝑑𝑜 𝑝𝑜𝑟 𝑠𝑎𝑙𝑑𝑜 = ∑ 𝑇𝐸𝑗 ∗ 𝜌𝑗
+𝑗
+ 
+Para obtener las TE correspondientes a las instituciones se siguen los criterios establecidos para 
+definir el universo de créditos incluidos en el reporte, en la sección anterior. Adicionalmente, la TE 
+se calcula distinguiendo entre el saldo otorgado con y sin promociones.  
+ 
+36 Es posible calcular la tasa de interés efectiva para subgrupos del total de la cliente la: la tasa de interés efectiva para la 
+cliente la no-totaler a se obtiene aplicando la fórmula únicamente a l as personas que no pagan el total de su deuda a l 
+final del periodo. También es posible calcular la tasa de interés efectiva sin promociones para l a cliente la no-totalera: 
+para esto se consideran , en el numerad or, solo los intereses generados a tasa normal (dejando fuera los intereses a tasa 
+preferencial) y , en el denominador, s olo el saldo a tasa normal (excluyendo el saldo de promociones a tasa preferencia l 
+y el saldo a tasa cero).  
+37 Es la tasa de interés que divide el saldo de crédito otorgado en dos segmentos del mismo monto.  
+PAGE 33
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 33 
+En este reporte se muestra, también, el número de tarjetas 38 y el saldo de crédito otorgado 39 
+concedido por cada institución intermediaria. Estos indicadores se presentan tanto para el conjunto 
+de tarjetas de crédito (la totalidad del sistema), como para cada institución intermediaria. 
+Los indicadores estadísticos mencionados se obtienen tanto para las personas tarjetahabientes que 
+acarrean una deuda a través del tiempo y que pagan intereses por no liquidar dicha deuda cada mes 
+(conocidos como no-totaleras40), como para todas las personas usuarias de tarjeta de crédito, lo que 
+incluye también a la clientela que cada mes paga la deuda en su totalidad (conocida como totalera). 
+En ambos casos el monto del crédito incorpora la cartera otorgada a tasas de interés promocionales, 
+incluso a tasa cero.  
+Adicionalmente, con el fin de que l as personas usuarias de la información aprecien que l as 
+instituciones intermediarias otorgan crédito a diferentes tasas de interés, se presentan dos gráficas 
+para cada institución que contienen las distribuciones de los saldos de crédito otorgados a cada nivel 
+de tasas.  
+Las gráficas contienen información de la cartera de la clientela no-totalera. Ambas gráficas 
+presentan distribuciones relativas; en la primera gráfica, cada barra indica la fracción del saldo de 
+crédito que la institución intermediaria otorga a esa tasa de interés en particular; por lo tanto, el 
+área de la gráfica en su conjunto suma 100 por ciento. La segunda gráfica acumula el porcentaje del 
+saldo de crédito otorgado a cada nivel de tasa de interés, al llegar a la tasa de interés más alta, el 
+saldo de crédito otorgado alcanza un valor del 100 por ciento. 
+5.3 Criterios de inclusión de instituciones 
+Existen instituciones con un número muy pequeño de clientes, lo que se traduce en una carencia de 
+masa crítica en la cartera, generando así una elevada volatilidad en sus tasas que puede conducir a 
+comparaciones inadecuadas. Por ello, se decidió no incluirlas, explícitamente, en los cuadros de este 
+reporte hasta que representen, al menos, el 0.05 por ciento del total de la clientela y sus datos sean 
+estables por un periodo de, al menos, dos bimestres.41 
+ 
+ 
+38 El número de tarjetas reportado no coincide con los de “tarjetas emitidas” y “tarjetas utilizadas” que el Banco de México 
+presenta  en la liga : 
+http://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?accion=consultarCuadro&idCuadro=CF
+256&sector=21&locale=es , debido a que en este reporte se excluyen las tarjetas que registran atrasos en sus p agos, así 
+como las tarjetas adicionales.  
+39 Este concepto corresponde al monto promedio diario del crédito recibido incluyendo promociones a meses sin 
+intereses.  
+40 En este reporte se usan estas denominaciones porque se han vuelto de uso común en el medio ba ncario.  
+41 En esta situación se encuentra n los productos de  Banca Mifel. 
+PAGE 34
+Banco de México 
+Uso Público 
+Información de acceso público. 
+ Indicadores básicos de tarjetas de crédito. Datos a junio de 2025 34 
+ 
+Julio 2021 

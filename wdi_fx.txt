@@ -1,0 +1,1 @@
+[{"page":1,"pages":1,"per_page":50,"total":1,"sourceid":"2","lastupdated":"2026-10-08"},[{"indicator":{"id":"PA.NUS.FCRF","value":"Official exchange rate (LCU per US$, period average)"},"country":{"id":"TH","value":"Thailand"},"countryiso3code":"THA","date":"2025","value":32.882809252867,"unit":"","obs_status":"","decimal":2}]]

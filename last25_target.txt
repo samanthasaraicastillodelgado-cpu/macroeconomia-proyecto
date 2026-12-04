@@ -1,0 +1,26 @@
+bopThai 53 | Of which: Reinvested earnings | 363.94 | 574.03 | 230.37 | 416.09 | 1,618.60 | 536.35
+bopThai 57 | 2.1 Income on equity | 10,166.56 | 6,287.63 | 5,571.27 | 7,237.70 | 8,834.53 | 4,539.32
+bopThai 58 | Of which: Reinvested earnings | 1,027.92 | 3,399.99 | 350.99 | 647.73 | -322.94 | -350.78
+bopThai 73 | 1. Direct investment | -3,063.28 | 962.92 | -165.62 | -2,477.92 | -1,309.17 | 814.27
+bopThai 75 | 1.1 Equity capital | 1,148.75 | 2,002.38 | 1,738.45 | 1,157.00 | 3,894.56 | 2,995.53
+bopThai 80 | 1.2 Other capital | 378.67 | 1,560.71 | 1,238.14 | -313.32 | 902.27 | -854.72
+bopThai 84 | 1.3 Equity capital | 3,539.70 | 2,456.63 | 3,656.79 | 2,777.64 | 5,681.77 | 2,363.69
+bopThai 88 | 1.4 Other capital | 1,051.00 | 143.55 | -514.58 | 543.95 | 424.24 | -1,037.15
+bopThai 93 | 2.1 Equity securities | 4,653.71 | 5,443.58 | 9,487.58 | 5,060.96 | 3,134.60 | 4,540.65
+bopThai 104 | 2.3 Equity securities | -77.51 | 1,713.66 | 139.21 | 117.91 | 656.00 | -306.26
+piiThai 75 | Net International Investment Position | 60,331.90 | 95,701.39 | 125,106.38 | 111,192.79 | 118,735.82 | 109,967.84
+NE.GDI.FPRV.ZS [('MEX', '2025', 19.2062392734912), ('THA', '2025', 16.5316807588859)]
+NE.GDI.FTOT.ZS [('MEX', '2025', 22.4057642595625), ('THA', '2025', 22.6635709444052)]
+NY.GDP.MKTP.CD [('MEX', '2025', 1832641364775.52), ('THA', '2025', 577009981112.015)]
+Ref {'id': 'DSD_TIVA_MAINSH@DF_MAINSH', 'version': '1.1', 'agencyID': 'OECD.STI.PIE', 'package': 'datastructure', 'class': 'Dataflow'}
+Ref {'id': 'STI.STI_IND', 'maintainableParentID': 'OECDCS1', 'maintainableParentVersion': '5.4', 'agencyID': 'OECD', 'package': 'categoryscheme', 'class': 'Category'}
+Ref {'id': 'DSD_TIVA_MAINSH@DF_MAINSH', 'version': '1.1', 'agencyID': 'OECD.STI.PIE', 'package': 'datastructure', 'class': 'Dataflow'}
+Ref {'id': 'TRD.TRD_GDS', 'maintainableParentID': 'OECDCS1', 'maintainableParentVersion': '5.4', 'agencyID': 'OECD', 'package': 'categoryscheme', 'class': 'Category'}
+Ref {'id': 'DSD_TIVA_MAINSH@DF_MAINSH', 'version': '1.1', 'agencyID': 'OECD.STI.PIE', 'package': 'datastructure', 'class': 'Dataflow'}
+Ref {'id': 'TRD.TRD_GLS', 'maintainableParentID': 'OECDCS1', 'maintainableParentVersion': '5.4', 'agencyID': 'OECD', 'package': 'categoryscheme', 'class': 'Category'}
+Ref {'id': 'DSD_TIVA_MAINSH@DF_MAINSH', 'version': '1.1', 'agencyID': 'OECD.STI.PIE', 'package': 'datastructure', 'class': 'Dataflow'}
+Ref {'id': 'TRD.TRD_POL', 'maintainableParentID': 'OECDCS1', 'maintainableParentVersion': '5.4', 'agencyID': 'OECD', 'package': 'categoryscheme', 'class': 'Category'}
+tivaFull HTTP Error 403: Forbidden
+FETCH tariffMeta 61037
+FETCH privateMeta 62716
+FETCH reservesMeta 57184
