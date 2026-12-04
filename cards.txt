@@ -1,0 +1,597 @@
+
+ 
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" >
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta http-equiv="X-UA-Compatible" content="ie=edge" /><title>
+	FI_CB_080_S3 Credit Card Data Classified by Types of Cards (Mar.2012-Jun.2025) 1/ 2/ 3/ 4/
+</title><meta name="description" content="ธนาคารแห่งประเทศไทย (ธปท.) เป็นองค์กรของรัฐที่มีบทบาทหน้าที่​​หลักในการบริหารจัดการให้ระบบเศรษฐกิจและการเงินของประเทศดำเนินไปด้วยความเรียบร้อย โดยผ่านการดำเนินนโยบายการเงินเพื่อสนับสนุนให้เศรษฐกิจของประเทศสามารถเติบโตได้อย่างมีเสถียรภาพในอัตราที่เหมาะสม" /><meta name="keywords" content="ธนาคารแห่งประเทศไทย,ธปท.,BOT,แบงก์ชาติ,Bank of Thailand" /><meta property="og:title" content="ธนาคารแห่งประเทศไทย | Bank of Thailand " /><meta property="og:description" content="ธนาคารแห่งประเทศไทย (ธปท.) เป็นองค์กรของรัฐที่มีบทบาทหน้าที่​​หลักในการบริหารจัดการให้ระบบเศรษฐกิจและการเงินของประเทศดำเนินไปด้วยความเรียบร้อย โดยผ่านการดำเนินนโยบายการเงินเพื่อสนับสนุนให้เศรษฐกิจของประเทศสามารถเติบโตได้อย่างมีเสถียรภาพในอัตราที่เหมาะสม" /><meta property="og:image" content="bot2023-images/Share.jpg" /><link rel="shortcut icon" href="bot2023-images/shortcut.png" type="image/x-icon" />
+
+    <!-- SEO -->
+    <meta name="description" /><meta name="keywords" /><meta name="author" />
+    <!-- Copyright -->
+    <meta name="copyright" />
+    <!-- Favicon -->
+
+
+
+
+    <!-- Lib Style  -->
+    <link href="bot2023-libs/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" /><link href="bot2023-libs/bootstrap-select/bootstrap-select.min.css" rel="stylesheet" type="text/css" /><link href="bot2023-libs/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+    <!-- Lib Style  -->
+    <!-- Custom Style -->
+    <link href="bot2023-css/fonts.css" rel="stylesheet" /><link href="bot2023-css/header/header.css" rel="stylesheet" /><link href="bot2023-css/footer/footer.css" rel="stylesheet" /><link href="bot2023-css/styles.css" rel="stylesheet" /><link href="bot2023-css/btws.css" rel="stylesheet" />
+    <!-- Custom Style -->
+
+    <link href="&lt;%=_webPageCSS%>" type="text/css" rel="stylesheet" />
+
+    <script type="text/javascript" language="JavaScript" src="JavaScript\PublicData.js"></script>
+    
+
+</head>
+
+
+
+<body class="load">
+    
+    <div class="main-all">
+        <!------- Header ------->
+        <div class="main-header">
+            <div id="scroll" class="header-menu withOutDeafult">
+                <nav class="navbar navbar-expand-xl">
+                    <div class="container custom-container">
+                    <a class="navbar-brand" href="#">
+                        <img class="brand-w" src="bot2023-images/logo-top-white.png" alt="">
+                        <img class="brand-b" src="bot2023-images/logo-top-blue.png" alt="">
+                    </a>
+                     
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navMenu"
+                            aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <div class="navbar-list-menu collapse navbar-collapse" id="navMenu">
+                        <ul class="navbar-nav top">
+                                 <!-- update menu desktop -->
+                                <li class="nav-item dropdown dropdown_top">
+                                    <a href="https://www.bot.or.th" class="nav-link"><span class="title-dropdown_top">Home</span></a>
+                                </li>
+                                <li class="nav-item dropdown dropdown_top">
+                                    <a href="https://www.bot.or.th/th/statistics.html" class="nav-link"><span class="title-dropdown_top">Statistics</span></a>
+                                </li>
+                                <li class="nav-item dropdown dropdown_top">
+                                    <a href="https://www.bot.or.th/th/about-us.html" class="nav-link"><span class="title-dropdown_top">About Us</span></a>
+                                </li>
+                                <li class="nav-item dropdown dropdown_top">
+                                    <a href="https://www.bot.or.th/th/contact-us.html" class="nav-link"><span class="title-dropdown_top">Contact Us</span></a>
+                                </li>
+                                <li class="nav-item dropdown dropdown_top">
+                                    <a href="https://services.bot.or.th/cpm" class="nav-link"><span class="title-dropdown_top">Helps / Complaints</span></a>
+                                </li>
+                              
+                             
+                            </ul>
+                        <!-- update menu mobile -->
+                        <div class="navbar-nav for-mobile d-flex d-xl-none">
+                            <div class="container custom-container">
+                                <ul class="list-menu-for-mobile bottom">
+                                    <li>
+                                        <a class="link-item-menu-main mega">
+                                            <span>Home</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="link-item-menu-main mega" href="https://www.bot.or.th/th/statistics.html">
+                                            <span>Statistics</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="link-item-menu-main mega">
+                                            <span>About Us</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="link-item-menu-main mega">
+                                            <span>Contact Us</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="link-item-menu-main mega">
+                                            <span>Helps / Complaints</span>
+                                        </a>
+                                    </li>
+                                      
+                                </ul>
+                            </div>
+                             
+                        </div>
+                        <!-- update menu mobile -->
+                    </div>
+                </div>
+                </nav>
+            </div>
+        </div>
+        <!------- Header ------->
+        <!-- ========================================================== -->
+        <div class="main-body">
+            <div class="header-mark"></div>
+            <div class="main-body-inner">
+                <!-- Title Page -->
+                <div class="block-title-detail-page">
+                    <div class="container custom-container">
+
+                        <div class="title-statistic-detail-content outright">
+                            <h3 class="report-title"></h3>
+                        </div>
+                        <div class="title-statistic-detail-description">
+                            
+                        </div>
+                    </div>
+                </div>
+                <!-- Title Page -->
+                <!-- News Media Detail Page -->
+                <form method="post" action="./BOTWEBSTAT.aspx?language=ENG&amp;reportID=757" id="form1" target="_top">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTQxNDg5MjIzMA8WLh4OX2ZyZWV6ZUNvbHVtbnMCAh4NX2dyYXBoVmlzaWJsZWgeIF92YWxpZFRvVGltZVBvaW50T2ZTZWxlY3RlZFByaW9kBQYyMDI1MDYeFF9zZXJ2aWNlTWFuYWdlclN0eWxlBRJTZXJ2aWNlTWFuYWdlclNob3ceEl9tZW51Qm90dG9tVmlzaWJsZWceFl9kZWZhdWx0R3JpZFpvbmVIZWlnaHQFBTIxMHB4HiJfdmFsaWRGcm9tVGltZVBvaW50T2ZTZWxlY3RlZFByaW9kBQYyMDEyMDMeEV9yZWxhdGVkbGlua1N0eWxlBQ9SZWxhdGVkbGlua0hpZGUeD19ncmlkWm9uZUhlaWdodAUFNDEwcHgeEF9ncmFwaFpvbmVIZWlnaHQFBTIwMHB4HhFfcmVsYXRlZGxpbmtXaWR0aAUDMHB4Hgtfc29ydFBlcmlvZAUEREVTQx4TX3JlbGF0ZWRsaW5rVmlzaWJsZWgeCF9ycHRUeXBlBQNCUzEeD19hbm90YXRpb25TdHlsZQUNQW5vdGF0aW9uU2hvdx4QX21lbnVCb3R0b21TdHlsZQUOTWVudUJvdHRvbVNob3ceDV93ZWJQYWdlVGl0bGUFf0Jhbmsgb2YgVGhhaWxhbmQgKFN0YXRpc3RpY2FsIERhdGEpICBGSV9DQl8wODBfUzMgQ3JlZGl0IENhcmQgRGF0YSBDbGFzc2lmaWVkIGJ5IFR5cGVzIG9mIENhcmRzIChNYXIuMjAxMi1KdW4uMjAyNSkgMS8gMi8gMy8gNC8eFl9zZXJ2aWNlTWFuYWdlclZpc2libGVnHgtfZnJlZXplUm93cwICHgpfZGF0YXNldElEAv1XHhBfYW5ub3RhdGlvbldpZHRoBQU5ODBweB4RX2Fub3RhdGlvblZpc2libGVnHgtfZ3JhcGhTdHlsZQUJR3JhcGhIaWRlFgQCAQ9kFjxmDw8WAh4EVGV4dAV1PGZvbnQgY29sb3I9JyM2MjYyNjInPlNlcnZpY2UgTWFuYWdlcjwvZm9udD4gPGEgaHJlZj0ibWFpbHRvOkRNRC1GSURhdGFUQGJvdC5vci50aCAiPkZpbmFuY2lhbCBJbnN0aXR1dGlvbiBUZWFtPC9hPiAgZGQCAQ8PFgQfFwULU29ydCBQZXJpb2QeB1Rvb2xUaXAFI1NvcnQgcGVyaW9kIEFzY2VuZGluZ+KAkyBEZXNjZW5kaW5nFgIeB29uY2xpY2sFDFNob3dMYXllcigpO2QCAg8PFgIfFwUIRG93bmxvYWRkZAIDDw8WAh8YBSVEb3dubG9hZCBzZWxlY3RlZCBkYXRhIGluIC54bHMgZm9ybWF0ZGQCBA8PFgIfGAUlRG93bmxvYWQgc2VsZWN0ZWQgZGF0YSBpbiAuY3N2IGZvcm1hdGRkAgUPDxYEHxcFBVByaW50HxgFHlByaW50IGRhdGEgZGlzcGxheWVkIG9uIHNjcmVlbhYCHxkFDFNob3dMYXllcigpO2QCBg8PFgIfGAUeUHJpbnQgZGF0YSBkaXNwbGF5ZWQgb24gc2NyZWVuFgIfGQUMU2hvd0xheWVyKCk7ZAIHDw8WBB8XBQhNZXRhZGF0YR8YBQ1WaWV3IG1ldGFkYXRhZGQCCA8PFgIfGAUNVmlldyBtZXRhZGF0YWRkAgkPEA8WAh4HVmlzaWJsZWgWAh4Ib25DaGFuZ2UFDFNob3dMYXllcigpOxAVARNQQl9CVFdTX0NCQ1JfMDAwMDAxFQEFMTEyNjEUKwMBZxYBZmQCCg8PFgIfFwUJRnJlcXVlbmN5ZGQCCw8QZBAVAQdNb250aGx5FQEDTVRIFCsDAWcWAWZkAgwPDxYEHxcFBEZyb20fGmhkZAINDxAPFgIfGmdkEBUNAAdKYW51YXJ5CEZlYnJ1YXJ5BU1hcmNoBUFwcmlsA01heQRKdW5lBEp1bHkGQXVndXN0CVNlcHRlbWJlcgdPY3RvYmVyCE5vdmVtYmVyCERlY2VtYmVyFQ0ACHh4eHgwMXh4CHh4eHgwMnh4CHh4eHgwM3h4CHh4eHgwNHh4CHh4eHgwNXh4CHh4eHgwNnh4CHh4eHgwN3h4CHh4eHgwOHh4CHh4eHgwOXh4CHh4eHgxMHh4CHh4eHgxMXh4CHh4eHgxMnh4FCsDDWdnZ2dnZ2dnZ2dnZ2cWAQIGZAIODxBkEBUAFQAUKwMAFgBkAg8PEGQQFQAVABQrAwAWAGQCEA8QDxYCHxpnZBAVDwAEMjAxMgQyMDEzBDIwMTQEMjAxNQQyMDE2BDIwMTcEMjAxOAQyMDE5BDIwMjAEMjAyMQQyMDIyBDIwMjMEMjAyNAQyMDI1FQ8ACDIwMTJ4eHh4CDIwMTN4eHh4CDIwMTR4eHh4CDIwMTV4eHh4CDIwMTZ4eHh4CDIwMTd4eHh4CDIwMTh4eHh4CDIwMTl4eHh4CDIwMjB4eHh4CDIwMjF4eHh4CDIwMjJ4eHh4CDIwMjN4eHh4CDIwMjR4eHh4CDIwMjV4eHh4FCsDD2dnZ2dnZ2dnZ2dnZ2dnZ2RkAhEPDxYEHxcFAlRvHxpoZGQCEg8QDxYCHxpoZBAVDQAHSmFudWFyeQhGZWJydWFyeQVNYXJjaAVBcHJpbANNYXkESnVuZQRKdWx5BkF1Z3VzdAlTZXB0ZW1iZXIHT2N0b2JlcghOb3ZlbWJlcghEZWNlbWJlchUNAAh4eHh4MDF4eAh4eHh4MDJ4eAh4eHh4MDN4eAh4eHh4MDR4eAh4eHh4MDV4eAh4eHh4MDZ4eAh4eHh4MDd4eAh4eHh4MDh4eAh4eHh4MDl4eAh4eHh4MTB4eAh4eHh4MTF4eAh4eHh4MTJ4eBQrAw1nZ2dnZ2dnZ2dnZ2dnFgECBmQCEw8QZBAVABUAFCsDABYAZAIUDxBkEBUAFQAUKwMAFgBkAhUPEA8WAh8aaGQQFQ8ABDIwMTIEMjAxMwQyMDE0BDIwMTUEMjAxNgQyMDE3BDIwMTgEMjAxOQQyMDIwBDIwMjEEMjAyMgQyMDIzBDIwMjQEMjAyNRUPAAgyMDEyeHh4eAgyMDEzeHh4eAgyMDE0eHh4eAgyMDE1eHh4eAgyMDE2eHh4eAgyMDE3eHh4eAgyMDE4eHh4eAgyMDE5eHh4eAgyMDIweHh4eAgyMDIxeHh4eAgyMDIyeHh4eAgyMDIzeHh4eAgyMDI0eHh4eAgyMDI1eHh4eBQrAw9nZ2dnZ2dnZ2dnZ2dnZ2cWAQIOZAIWDw8WBB8XBSMmbmJzcDsmbmJzcDsoIE1BUiAyMDEyIC0gSlVOIDIwMjUgKR8aZ2RkAhcPDxYCHxpnFgIfGQUMU2hvd0xheWVyKCk7ZAIYDw8WAh8XBSBMYXN0IFVwZGF0ZWQgOiAwOCBBdWcgMjAyNSAwOTowMWRkAhkPDxYCHxcFGChVbml0OiBNaWxsaW9ucyBvZiBCYWh0KWRkAhoPPCsACwIADxYKHhNVc2VBY2Nlc3NpYmxlSGVhZGVyZx4IRGF0YUtleXMWAB4LXyFJdGVtQ291bnQCCx4JUGFnZUNvdW50AgEeFV8hRGF0YVNvdXJjZUl0ZW1Db3VudAILFgIeBXN0eWxlBR50YWJsZS1sYXlvdXQ6Zml4ZWQ7d2lkdGg6MTAwJTsKFCsACzwrAAQBABYIHgpIZWFkZXJUZXh0BQJDMB4JRGF0YUZpZWxkBQJDMB4OU29ydEV4cHJlc3Npb24FAkMwHghSZWFkT25seWg8KwAEAQAWCB8iBQJDMR8jBQJDMR8kBQJDMR8laDwrAAQBABYIHyIFAkMyHyMFAkMyHyQFAkMyHyVoPCsABAEAFggfIgUCQzMfIwUCQzMfJAUCQzMfJWg8KwAEAQAWCB8iBQJDNB8jBQJDNB8kBQJDNB8laDwrAAQBABYIHyIFAkM1HyMFAkM1HyQFAkM1HyVoPCsABAEAFggfIgUCQzYfIwUCQzYfJAUCQzYfJWg8KwAEAQAWCB8iBQJDNx8jBQJDNx8kBQJDNx8laDwrAAQBABYIHyIFAkM4HyMFAkM4HyQFAkM4HyVoPCsABAEAFggfIgUCQzkfIwUCQzkfJAUCQzkfJWg8KwAEAQAWCB8iBQNDMTAfIwUDQzEwHyQFA0MxMB8laBYCZg9kFhYCAQ8PFgQeCENzc0NsYXNzBRFidHdzLXRhYmxlLWhlYWRlch4EXyFTQgICZBYWZg8PFgIfFwUGJm5ic3A7FgQfIQXlAWJvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7d2lkdGg6MzBweDt2ZXJ0aWNhbC1hbGlnbjp0b3A7Zm9udC13ZWlnaHQ6Ym9sZDtib3JkZXItdG9wOjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiMwMDAwMDA7Ym9yZGVyLWxlZnQ6MXB4IHNvbGlkICNEOEQ4RDg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2JhY2tncm91bmQtY29sb3I6I0VBRUFFQTt3b3JkLXdyYXA6YnJlYWstd29yZDseBWFsaWduBQZjZW50ZXJkAgEPDxYCHxcFBiZuYnNwOxYEHyEFyAFib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4O3dpZHRoOjQyNHB4O3ZlcnRpY2FsLWFsaWduOnRvcDtmb250LXdlaWdodDpib2xkO2NvbG9yOiMwMDAwMDA7d29yZC13cmFwOmJyZWFrLXdvcmQ7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2JhY2tncm91bmQtY29sb3I6I0VBRUFFQTtib3JkZXItdG9wOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQZjZW50ZXJkAgIPDxYCHxcFCkpVTiAyMDI1IHAWBB8hBccBYm9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODt3aWR0aDo4NXB4O3ZlcnRpY2FsLWFsaWduOnRvcDtmb250LXdlaWdodDpib2xkO2NvbG9yOiMwMDAwMDA7d29yZC13cmFwOmJyZWFrLXdvcmQ7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2JhY2tncm91bmQtY29sb3I6I0VBRUFFQTtib3JkZXItdG9wOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQZjZW50ZXJkAgMPDxYCHxcFBiZuYnNwOxYEHyEFxwFib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4O3dpZHRoOjg1cHg7dmVydGljYWwtYWxpZ246dG9wO2ZvbnQtd2VpZ2h0OmJvbGQ7Y29sb3I6IzAwMDAwMDt3b3JkLXdyYXA6YnJlYWstd29yZDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7YmFja2dyb3VuZC1jb2xvcjojRUFFQUVBO2JvcmRlci10b3A6MXB4IHNvbGlkICNEOEQ4RDg7HygFBmNlbnRlcmQCBA8PFgIfFwUGJm5ic3A7FgQfIQXHAWJvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7d2lkdGg6ODVweDt2ZXJ0aWNhbC1hbGlnbjp0b3A7Zm9udC13ZWlnaHQ6Ym9sZDtjb2xvcjojMDAwMDAwO3dvcmQtd3JhcDpicmVhay13b3JkO2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtiYWNrZ3JvdW5kLWNvbG9yOiNFQUVBRUE7Ym9yZGVyLXRvcDoxcHggc29saWQgI0Q4RDhEODsfKAUGY2VudGVyZAIFDw8WAh8XBQYmbmJzcDsWBB8hBccBYm9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODt3aWR0aDo4NXB4O3ZlcnRpY2FsLWFsaWduOnRvcDtmb250LXdlaWdodDpib2xkO2NvbG9yOiMwMDAwMDA7d29yZC13cmFwOmJyZWFrLXdvcmQ7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2JhY2tncm91bmQtY29sb3I6I0VBRUFFQTtib3JkZXItdG9wOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQZjZW50ZXJkAgYPDxYCHxcFBiZuYnNwOxYEHyEFxwFib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4O3dpZHRoOjg1cHg7dmVydGljYWwtYWxpZ246dG9wO2ZvbnQtd2VpZ2h0OmJvbGQ7Y29sb3I6IzAwMDAwMDt3b3JkLXdyYXA6YnJlYWstd29yZDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7YmFja2dyb3VuZC1jb2xvcjojRUFFQUVBO2JvcmRlci10b3A6MXB4IHNvbGlkICNEOEQ4RDg7HygFBmNlbnRlcmQCBw8PFgIfFwUGJm5ic3A7FgQfIQXHAWJvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7d2lkdGg6ODVweDt2ZXJ0aWNhbC1hbGlnbjp0b3A7Zm9udC13ZWlnaHQ6Ym9sZDtjb2xvcjojMDAwMDAwO3dvcmQtd3JhcDpicmVhay13b3JkO2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtiYWNrZ3JvdW5kLWNvbG9yOiNFQUVBRUE7Ym9yZGVyLXRvcDoxcHggc29saWQgI0Q4RDhEODsfKAUGY2VudGVyZAIIDw8WAh8XBQYmbmJzcDsWBB8hBccBYm9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODt3aWR0aDo4NXB4O3ZlcnRpY2FsLWFsaWduOnRvcDtmb250LXdlaWdodDpib2xkO2NvbG9yOiMwMDAwMDA7d29yZC13cmFwOmJyZWFrLXdvcmQ7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2JhY2tncm91bmQtY29sb3I6I0VBRUFFQTtib3JkZXItdG9wOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQZjZW50ZXJkAgkPDxYCHxcFBiZuYnNwOxYEHyEFxwFib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4O3dpZHRoOjg1cHg7dmVydGljYWwtYWxpZ246dG9wO2ZvbnQtd2VpZ2h0OmJvbGQ7Y29sb3I6IzAwMDAwMDt3b3JkLXdyYXA6YnJlYWstd29yZDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7YmFja2dyb3VuZC1jb2xvcjojRUFFQUVBO2JvcmRlci10b3A6MXB4IHNvbGlkICNEOEQ4RDg7HygFBmNlbnRlcmQCCg8PFgIfFwUGJm5ic3A7FgQfIQXHAWJvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7d2lkdGg6ODVweDt2ZXJ0aWNhbC1hbGlnbjp0b3A7Zm9udC13ZWlnaHQ6Ym9sZDtjb2xvcjojMDAwMDAwO3dvcmQtd3JhcDpicmVhay13b3JkO2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtiYWNrZ3JvdW5kLWNvbG9yOiNFQUVBRUE7Ym9yZGVyLXRvcDoxcHggc29saWQgI0Q4RDhEODsfKAUGY2VudGVyZAICDw8WBB8mBRFidHdzLXRhYmxlLWhlYWRlch8nAgJkFhZmDw8WAh8XBQYmbmJzcDsWBB8hBcgBYm9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODt3aWR0aDozMHB4O3ZlcnRpY2FsLWFsaWduOnRvcDtmb250LXdlaWdodDpib2xkO2NvbG9yOiMwMDAwMDA7Ym9yZGVyLWxlZnQ6MXB4IHNvbGlkICNEOEQ4RDg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2JhY2tncm91bmQtY29sb3I6I0VBRUFFQTt3b3JkLXdyYXA6YnJlYWstd29yZDsfKAUGY2VudGVyZAIBDw8WAh8XBQYmbmJzcDsWBB8hBasBd2lkdGg6NDI0cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O3ZlcnRpY2FsLWFsaWduOnRvcDt3b3JkLXdyYXA6YnJlYWstd29yZDtiYWNrZ3JvdW5kLWNvbG9yOiNFQUVBRUE7Y29sb3I6IzAwMDAwMDtmb250LXdlaWdodDpib2xkO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBmNlbnRlcmQCAg8PFgIfFwUaVG90YWwgTnVtYmVyIG9mIEFjY291bnQgNS8WBB8hBaoBd2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7dmVydGljYWwtYWxpZ246dG9wO3dvcmQtd3JhcDpicmVhay13b3JkO2JhY2tncm91bmQtY29sb3I6I0VBRUFFQTtjb2xvcjojMDAwMDAwO2ZvbnQtd2VpZ2h0OmJvbGQ7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUGY2VudGVyZAIDDw8WAh8XBRVDcmVkaXQgT3V0c3RhbmRpbmcgNi8WBB8hBaoBd2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7dmVydGljYWwtYWxpZ246dG9wO3dvcmQtd3JhcDpicmVhay13b3JkO2JhY2tncm91bmQtY29sb3I6I0VBRUFFQTtjb2xvcjojMDAwMDAwO2ZvbnQtd2VpZ2h0OmJvbGQ7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUGY2VudGVyZAIEDw8WAh8XBSZBbW91bnQgb2YgT3V0c3RhbmRpbmcgb3ZlciAzIG1vbnRocyA3LxYEHyEFqgF3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODt2ZXJ0aWNhbC1hbGlnbjp0b3A7d29yZC13cmFwOmJyZWFrLXdvcmQ7YmFja2dyb3VuZC1jb2xvcjojRUFFQUVBO2NvbG9yOiMwMDAwMDA7Zm9udC13ZWlnaHQ6Ym9sZDtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQZjZW50ZXJkAgUPDxYCHxcFNUxvY2FsIFB1cmNoYXNlIFZvbHVtZSBvbiBEb21lc3RpY2FsbHktaXNzdWVkIENhcmRzIDgvFgQfIQWqAXdpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O3ZlcnRpY2FsLWFsaWduOnRvcDt3b3JkLXdyYXA6YnJlYWstd29yZDtiYWNrZ3JvdW5kLWNvbG9yOiNFQUVBRUE7Y29sb3I6IzAwMDAwMDtmb250LXdlaWdodDpib2xkO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBmNlbnRlcmQCBg8PFgIfFwUwTG9jYWwgUHVyY2hhc2UgVm9sdW1lIG9uIEZvcmVpZ24taXNzdWVkIENhcmRzIDgvFgQfIQWqAXdpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O3ZlcnRpY2FsLWFsaWduOnRvcDt3b3JkLXdyYXA6YnJlYWstd29yZDtiYWNrZ3JvdW5kLWNvbG9yOiNFQUVBRUE7Y29sb3I6IzAwMDAwMDtmb250LXdlaWdodDpib2xkO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBmNlbnRlcmQCBw8PFgIfFwUeVG90YWwgTG9jYWwgUHVyY2hhc2UgVm9sdW1lIDgvFgQfIQWqAXdpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O3ZlcnRpY2FsLWFsaWduOnRvcDt3b3JkLXdyYXA6YnJlYWstd29yZDtiYWNrZ3JvdW5kLWNvbG9yOiNFQUVBRUE7Y29sb3I6IzAwMDAwMDtmb250LXdlaWdodDpib2xkO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBmNlbnRlcmQCCA8PFgIfFwU4T3ZlcnNlYXMgUHVyY2hhc2UgVm9sdW1lIG9uIERvbWVzdGljYWxseS1pc3N1ZWQgQ2FyZHMgOC8WBB8hBaoBd2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7dmVydGljYWwtYWxpZ246dG9wO3dvcmQtd3JhcDpicmVhay13b3JkO2JhY2tncm91bmQtY29sb3I6I0VBRUFFQTtjb2xvcjojMDAwMDAwO2ZvbnQtd2VpZ2h0OmJvbGQ7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUGY2VudGVyZAIJDw8WAh8XBQ9DYXNoIEFkdmFuY2UgOS8WBB8hBaoBd2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7dmVydGljYWwtYWxpZ246dG9wO3dvcmQtd3JhcDpicmVhay13b3JkO2JhY2tncm91bmQtY29sb3I6I0VBRUFFQTtjb2xvcjojMDAwMDAwO2ZvbnQtd2VpZ2h0OmJvbGQ7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUGY2VudGVyZAIKDw8WAh8XBRpUb3RhbCBDYXJkIFVzYWdlIFZvbHVtZSA4LxYEHyEFqgF3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODt2ZXJ0aWNhbC1hbGlnbjp0b3A7d29yZC13cmFwOmJyZWFrLXdvcmQ7YmFja2dyb3VuZC1jb2xvcjojRUFFQUVBO2NvbG9yOiMwMDAwMDA7Zm9udC13ZWlnaHQ6Ym9sZDtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQZjZW50ZXJkAgMPZBYWZg8PFgIfFwUBMRYEHyEFdndpZHRoOjMwcHg7Ym9yZGVyLWxlZnQ6MXB4IHNvbGlkICNEOEQ4RDg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiMwMDcyQTM7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgEPDxYCHxcFEzEuIENvbW1lcmNpYWwgQmFua3MWBB8hBW53b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo0MjRweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzAwNzJBMztib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQRsZWZ0ZAICDw8WAh8XBQk5LDM1MiwwOTEWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIDDw8WAh8XBQoyMTksMTU3Ljg3FgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCBA8PFgIfFwUINiwyMTcuNjMWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIFDw8WAh8XBQk5MCw2NjQuMTEWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIGDw8WAh8XBQkyNCw4MTMuNDIWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIHDw8WAh8XBQoxMTUsNDc3LjUzFgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCCA8PFgIfFwUIOSw5MDYuMjUWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIJDw8WAh8XBQg2LDUxMi45NBYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgoPDxYCHxcFCjEzMSw4OTYuNzIWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIED2QWFmYPDxYCHxcFATIWBB8hBXZ3aWR0aDozMHB4O2JvcmRlci1sZWZ0OjFweCBzb2xpZCAjRDhEOEQ4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojMDA3MkEzO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIBDw8WAh8XBSUmbmJzcDsmbmJzcDsmbmJzcDsmbmJzcDsxLjEgQmFuayBDYXJkFgQfIQVud29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6NDI0cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiMwMDcyQTM7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUEbGVmdGQCAg8PFgIfFwUHMzA4LDcwNBYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgMPDxYCHxcFCDQsMTgyLjQ2FgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCBA8PFgIfFwUFNTIuMDYWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIFDw8WAh8XBQgzLDc2My4zNRYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgYPDxYCHxcFBG4uYS4WBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIHDw8WAh8XBQgzLDc2My4zNRYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAggPDxYCHxcFBDAuMDAWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIJDw8WAh8XBQQwLjAwFgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCCg8PFgIfFwUIMyw3NjMuMzUWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIFD2QWFmYPDxYCHxcFATMWBB8hBXZ3aWR0aDozMHB4O2JvcmRlci1sZWZ0OjFweCBzb2xpZCAjRDhEOEQ4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojMDA3MkEzO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIBDw8WAh8XBSkmbmJzcDsmbmJzcDsmbmJzcDsmbmJzcDsxLjIgQWZmaW5pdHkgQ2FyZBYEHyEFbndvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjQyNHB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojMDA3MkEzO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBGxlZnRkAgIPDxYCHxcFCTksMDQzLDM4NxYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgMPDxYCHxcFCjIxNCw5NzUuNDAWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIEDw8WAh8XBQg2LDE2NS41NxYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgUPDxYCHxcFCTg2LDkwMC43NxYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgYPDxYCHxcFBG4uYS4WBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIHDw8WAh8XBQk4Niw5MDAuNzcWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIIDw8WAh8XBQg5LDkwNi4yNRYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgkPDxYCHxcFCDMsNjMyLjkzFgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCCg8PFgIfFwUKMTAwLDQzOS45NRYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgYPZBYWZg8PFgIfFwUBNBYEHyEFdndpZHRoOjMwcHg7Ym9yZGVyLWxlZnQ6MXB4IHNvbGlkICNEOEQ4RDg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiMwMDcyQTM7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgEPDxYCHxcFRSZuYnNwOyZuYnNwOyZuYnNwOyZuYnNwOzEuMyBPdGhlciBDb3Jwb3JhdGlvbnMgb3IgRm9yZWlnbiBDcmVkaXQgQ2FyZBYEHyEFbndvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjQyNHB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojMDA3MkEzO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBGxlZnRkAgIPDxYCHxcFBG4uYS4WBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIDDw8WAh8XBQRuLmEuFgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCBA8PFgIfFwUEbi5hLhYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgUPDxYCHxcFBG4uYS4WBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIGDw8WAh8XBQkyNCw4MTMuNDIWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIHDw8WAh8XBQkyNCw4MTMuNDIWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIIDw8WAh8XBQRuLmEuFgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCCQ8PFgIfFwUIMiw4ODAuMDEWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIKDw8WAh8XBQkyNyw2OTMuNDMWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIHD2QWFmYPDxYCHxcFATUWBB8hBXZ3aWR0aDozMHB4O2JvcmRlci1sZWZ0OjFweCBzb2xpZCAjRDhEOEQ4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojMDA3MkEzO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIBDw8WAh8XBQsyLiBOb24tQmFuaxYEHyEFbndvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjQyNHB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojMDA3MkEzO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBGxlZnRkAgIPDxYCHxcFCjE2LDg3OCwwMzEWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIDDw8WAh8XBQoyMzgsNDAxLjc0FgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCBA8PFgIfFwUINCwwNTUuNDkWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIFDw8WAh8XBQk2NiwyMTUuNDAWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIGDw8WAh8XBQY2NDMuNzYWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIHDw8WAh8XBQk2Niw4NTkuMTYWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIIDw8WAh8XBQg3LDExOC4wMxYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgkPDxYCHxcFCTEwLDIwMS44MBYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgoPDxYCHxcFCTg0LDE3OC45ORYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAggPZBYWZg8PFgIfFwUBNhYEHyEFdndpZHRoOjMwcHg7Ym9yZGVyLWxlZnQ6MXB4IHNvbGlkICNEOEQ4RDg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiMwMDcyQTM7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgEPDxYCHxcFKCZuYnNwOyZuYnNwOyZuYnNwOyZuYnNwOzIuMSBDb21wYW55IENhcmQWBB8hBW53b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo0MjRweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzAwNzJBMztib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQRsZWZ0ZAICDw8WAh8XBQcxNDMsNTI5FgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCAw8PFgIfFwUIMiw5MTguMTUWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIEDw8WAh8XBQUyMy4zMhYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgUPDxYCHxcFCDEsMjYwLjYyFgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCBg8PFgIfFwUEbi5hLhYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgcPDxYCHxcFCDEsMjYwLjYyFgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCCA8PFgIfFwUIMSwzNTUuOTAWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIJDw8WAh8XBQUxNC4xNxYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgoPDxYCHxcFCDIsNjMwLjY5FgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCCQ9kFhZmDw8WAh8XBQE3FgQfIQV2d2lkdGg6MzBweDtib3JkZXItbGVmdDoxcHggc29saWQgI0Q4RDhEODtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzAwNzJBMztib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCAQ8PFgIfFwUpJm5ic3A7Jm5ic3A7Jm5ic3A7Jm5ic3A7Mi4yIEFmZmluaXR5IENhcmQWBB8hBW53b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo0MjRweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzAwNzJBMztib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQRsZWZ0ZAICDw8WAh8XBQoxNiw3MzQsNTAyFgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCAw8PFgIfFwUKMjM1LDQ4My42MBYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgQPDxYCHxcFCDQsMDMyLjE3FgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCBQ8PFgIfFwUJNjQsOTU0Ljc4FgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCBg8PFgIfFwUEbi5hLhYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgcPDxYCHxcFCTY0LDk1NC43OBYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAggPDxYCHxcFCDUsNzYyLjEzFgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCCQ8PFgIfFwUJMTAsMTg3LjYzFgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCCg8PFgIfFwUJODAsOTA0LjU0FgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCCg9kFhZmDw8WAh8XBQE4FgQfIQV2d2lkdGg6MzBweDtib3JkZXItbGVmdDoxcHggc29saWQgI0Q4RDhEODtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzAwNzJBMztib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCAQ8PFgIfFwVFJm5ic3A7Jm5ic3A7Jm5ic3A7Jm5ic3A7Mi4zIE90aGVyIENvcnBvcmF0aW9ucyBvciBGb3JlaWduIENyZWRpdCBDYXJkFgQfIQVud29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6NDI0cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiMwMDcyQTM7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUEbGVmdGQCAg8PFgIfFwUEbi5hLhYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgMPDxYCHxcFBG4uYS4WBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIEDw8WAh8XBQRuLmEuFgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCBQ8PFgIfFwUEbi5hLhYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgYPDxYCHxcFBjY0My43NhYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgcPDxYCHxcFBjY0My43NhYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAggPDxYCHxcFBG4uYS4WBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIJDw8WAh8XBQQwLjAwFgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCCg8PFgIfFwUGNjQzLjc2FgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCCw9kFhZmDw8WAh8XBQE5FgQfIQV2d2lkdGg6MzBweDtib3JkZXItbGVmdDoxcHggc29saWQgI0Q4RDhEODtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzAwNzJBMztib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCAQ8PFgIfFwUIMy4gVG90YWwWBB8hBW53b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo0MjRweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzAwNzJBMztib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQRsZWZ0ZAICDw8WAh8XBQoyNiwyMzAsMTIyFgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCAw8PFgIfFwUKNDU3LDU1OS42MRYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgQPDxYCHxcFCTEwLDI3My4xMhYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAgUPDxYCHxcFCjE1Niw4NzkuNTEWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIGDw8WAh8XBQkyNSw0NTcuMTgWBB8hBW13b3JkLXdyYXA6YnJlYWstd29yZDt3aWR0aDo4NXB4O2JvcmRlci1yaWdodDoxcHggc29saWQgI0Q4RDhEODtjb2xvcjojNjI2MjYyO2JvcmRlci1ib3R0b206MXB4IHNvbGlkICNEOEQ4RDg7HygFBXJpZ2h0ZAIHDw8WAh8XBQoxODIsMzM2LjY5FgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCCA8PFgIfFwUJMTcsMDI0LjI4FgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCCQ8PFgIfFwUJMTYsNzE0Ljc0FgQfIQVtd29yZC13cmFwOmJyZWFrLXdvcmQ7d2lkdGg6ODVweDtib3JkZXItcmlnaHQ6MXB4IHNvbGlkICNEOEQ4RDg7Y29sb3I6IzYyNjI2Mjtib3JkZXItYm90dG9tOjFweCBzb2xpZCAjRDhEOEQ4Ox8oBQVyaWdodGQCCg8PFgIfFwUKMjE2LDA3NS43MRYEHyEFbXdvcmQtd3JhcDpicmVhay13b3JkO3dpZHRoOjg1cHg7Ym9yZGVyLXJpZ2h0OjFweCBzb2xpZCAjRDhEOEQ4O2NvbG9yOiM2MjYyNjI7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgI0Q4RDhEODsfKAUFcmlnaHRkAhsPDxYCHxcFwAo8Yj5SZW1hcms6PC9iPjxicj4xLyBGcm9tIFE0LzIwMDIgb253YXJkICwgY3JlZGl0IGNhcmQgZGF0YSB3aWxsIGJlIGRpc3NlbWluYXRlZCBpbiBhIGZvcm1hdCBwcm92aWRlZCBieSBCT1QncyBOb3RpY2lmaWNhdGlvbiBOby5GUEcuKDIxKUMuMjA3LzI1NDUgZGF0ZWQgMTIgTm92ZW1iZXIgMjAwMi4gU28gbW9udGhseSBjcmVkaXQgY2FyZCBkYXRhIGlzbid0IGF2YWlsYWJsZS48YnI+Mi8gRnJvbSBRNC8yMDAyIG9ud2FyZCAsIE5vbiAtIEJhbmsgaW5jbHVkZSBLcnVuZ3RoYWkgQ2FyZCBQdWJsaWMgQ29tcGFueSBMaW1pdGVkICBhbmQgIEtydW5nIFNyaWF5dWRoeWEgQ2FyZCBDby5MdGQuPGJyPjMvIFNpbmNlIEphbiAyMDA1IGNoYW5nZSBmcmVxdWVuY3kgcXVhcnRlcmx5IHRvIG1vbnRobHkuPGJyPjQvIFZvbHVtZSBvZiBsb2NhbCBjYXJkIHVzYWdlIGFicm9hZCBkdXJpbmcgRGVjIDIwMTAgYW5kIEZlYiAyMDExIGluY3JlYXNlZCBkcmFzdGljYWxseSBkdWUgdG8gdGhlIGVycm9yIGRhdGEgc3VibWlzc2lvbiwgd2hpY2ggc29tZSBkb21lc3RpYyAgc3BlbmRpbmcgd2VyZSByZXBvcnRlZCB0byBiZSBmcm9tIGFicm9hZCwgY2F1c2VkIGJ5IHRoZSBjaGFuZ2UgaW4gdGhlIHNldHRsZW1lbnQgc3lzdGVtIGJldHdlZW4gYmFua3MuPGJyPjUvIFRvdGFsIG51bWJlciBvZiBhY2NvdW50IHJlZmVyIHRvIG51bWJlciBvZiBhY2NvdW50IG9mIGNyZWRpdCBjYXJkIGxvYW4gdGhhdCBpcyBvdXRzdGFuZGluZyBhcyBhdCB0aGUgZW5kIG9mIHBlcmlvZC48YnI+Ni8gT3V0c3RhbmRpbmcgYXMgYXQgdGhlIGVuZCBvZiBwZXJpb2QuPGJyPjcvIEFtb3VudCBvZiAgb3V0c3RhbmRpbmcgbW9yZSB0aGFuIDMgbW9udGhzIGluY2x1ZGUgb3ZlcmR1ZSBsb2FucyBvZiB3aGljaCB0aGUgcGF5bWVudHMgb2YgcHJpbmNpcGFsIG9yIGludGVyZXN0IGFyZSBsYXRlIGJ5IDMgbW9udGhzIG9yIG1vcmUgZnJvbSB0aGUgZHVlIGRhdGUuIFRoZXNlIGl0ZW1zIHdpbGwgYmUgcmVwb3J0ZWQgb25seSBhdCB0aGUgZW5kIG9mIHF1YXJ0ZXIuPGJyPjgvIEFtb3VudHMgYXJlIGZsb3dzIHdpdGhpbiBzcGVjaWZpZWQgcGVyaW9kLjxicj45LyBBbW91bnRzIGFyZSBmbG93cyB3aXRoaW4gc3BlY2lmaWVkIHBlcmlvZC4gRHVyaW5nIDIwMDIgLSAyMDExLCBDYXNoIEFkdmFuY2Ugb2YgT3RoZXIgQ29ycG9yYXRpb25zIG9yIEZvcmVpZ24gQ3JlZGl0IENhcmQgaW5jbHVkZWQgY2FzaCB3aXRoZHJhd2FsIGZyb20gZGVwb3NpdCBhY2NvdW50IHZpYSBjcmVkaXQgY2FyZC4gRnJvbSBKYW51YXJ5IDIwMTIgb253YXJkcywgZGF0YSBvbiB0aGlzIGl0ZW0gZGlzcGxheSBvbmx5IGNhc2ggYWR2YW5jZS5kZAIcDw8WAh8YBSNTb3J0IHBlcmlvZCBBc2NlbmRpbmfigJMgRGVzY2VuZGluZxYCHxkFDFNob3dMYXllcigpO2QCHg8PFgIfFwUZPGI+UmVsYXRlZCBMaW5rczo8L2I+PGJyPmRkAgIPDxYCHxcFWkZJX0NCXzA4MF9TMyBDcmVkaXQgQ2FyZCBEYXRhIENsYXNzaWZpZWQgYnkgVHlwZXMgb2YgQ2FyZHMgKE1hci4yMDEyLUp1bi4yMDI1KSAxLyAyLyAzLyA0L2RkGAEFHl9fQ29udHJvbHNSZXF1aXJlUG9zdEJhY2tLZXlfXxYFBQ5pbWJFeHBvcnRUYWJsZQUNaW1iRXhwb3J0VGV4dAUIaW1iUHJpbnQFC2ltYk1ldGFkYXRhBQ1pbWJTb3J0UGVyaW9kRGQAd75r5/p2SVc2X9npk5+O7skGPdYLMWycVHGZ7UE=" />
+
+<script language=javascript>
+				
+					 function FreezeGridColumns(dgTbl, colNo) 
+					 {								
+					 	var tbl = document.getElementById(dgTbl);
+                        //NT 24/04/2007: check 'undefined'
+                        if ( typeof(tbl) != 'undefined' )
+                        {
+					 	    for ( var i=0; i<tbl.rows.length; i++)
+					 	    {
+					 		    for ( var j=0; j<colNo; j++) 
+					 		    { 
+					 			    tbl.rows[i].cells[j].className = 'locked'; 
+					 		    } 
+					 	    } 				
+                        }
+					 } 
+				
+</script>
+					  <style TYPE='text/css'> 
+					/* Locks table header */
+					th 
+					{ 					
+						/* border-right: 1px solid silver; */ 
+						position:relative;
+						cursor: default;
+						/*IE5+ only*/ 
+						top: expression(this.parentElement.parentElement.parentElement.parentElement.scrollTop -2);
+						z-index: 10;	
+					}
+					TR.GridNormal TH, TR.GridAlternate TH
+					{
+						text-align:left;
+					}
+					TR.GridHeader TH
+					{
+						text-align:center;
+					}					
+						
+					/* Locks the left column */ 
+					td.locked, th.locked 
+					{ 					
+						/* border-right: 1px solid silver; */ 
+						position:relative; 
+						cursor: default; 
+						/*IE5+ only*/	
+						left: expression(this.parentElement.parentElement.parentElement.parentElement.scrollLeft-2);	
+					} 
+					
+					/* Keeps the header as the top most item. Important for top left item*/ 
+					th.locked {z-index: 99;} 
+					</style> 
+					
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="5F2DAFD4" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdACei5eiK8l8ZJF5g2eEcOlmy5b4UsAgDD/evSygcNhJK0iY0QZytZocroleNQmYGdEDxOs6ynwdpmCI6UGxGM9T6gu4XjB5ih+WTlQ15QNeLRO66LinRzrnliJmo/fFcV6mZvv6XRZPc1rD1z84VDs4+tLsIXUg4NNHxtsmFWNr9YL4S9WzFjsjqI2SrekA4sgGONIcDykrgKjR4HBtcyLWVLqiqfpAvrMVe52Cyx7lRQtYB3+JfRagZoFHTp7CgkQ6HwdhfmpM4+pUX24d4GHbrmW9nn3OeClhOzWCHfx/rOX22bVuSOPZWiilPNRM2DIAdeNAEp9FLwtrs8ly+Wnc5CqmQ9jftlSsMPz2G9MOx0L04LvLzMh1coScmrHndo+osHsfOsGTCm+8AMlVWTDCDxmKs4Fb7aWBOXdjF3++qoK5QWeoNDZr0gv605CP5MFFPYx4HW6QUYyyr71oX0hvHZ/6NdOdollwVr3F3VErFkD1flo/2kPsa2jUWtkdHin5F1n/iiLSETjLxmjdPTD1mFGHHBPC0GZVv6lGcDO4/J5IuKRyWWK/IxtVOIDPczEPfxWtBnA2FJvwACve+9fHxGACKuBMPReq81KsFPULqHqywstZL02YDr/woBU/qhx+pBjTZXwDNs1wEQI+1Y4yZ3MAiqot7qotea+Q7pVt5hm/0+Ur6nUb5+9LmybKekm/Y5mUJZcM/4LqfaIjcvMRTXS/5jrMQxBZK3dZxxpxhL3tMuWWABlFIEqln5pOL7Tx2jnkXQ+G4YDxnsz4G5m03POaW1pQztoQA36D1w/+bXUC+705yIp23NCN+wv3bN5m/hSpYO6IAGSm8klkGRQjMqorzhBbRk5tM1zWw1dL/AQ==" />
+                    <div class="block-news-media-detail statistic-detail">
+                        <div class="container custom-container">
+                            <div class="block-statistic-detail">
+                                <div class="statistic-detail-inner btw-stat">
+                                    <div class="bizshr-compre-block">
+                                        <div class="block-title-head-btw-stat">
+                                            <h3 class="report-title"></h3>
+                                        </div>
+                                        <div class="mailto-btw-stat">
+                                            <p>
+                                                <span id="lblServiceManager"><font color='#626262'>Service Manager</font> <a href="mailto:DMD-FIDataT@bot.or.th ">Financial Institution Team</a>  </span></p>
+                                        </div>
+                                        <div class="block-btw-stat-date-fix">
+                                            <button>
+                                                <p>
+                                                    <a onclick="ShowLayer();" id="lnbSortPeriod" title="Sort period Ascending– Descending" href="javascript:__doPostBack(&#39;lnbSortPeriod&#39;,&#39;&#39;)">Sort Period</a></p>
+                                            </button>
+                                            <button>
+                                                <p class="v-align-middle">
+                                                    <span id="lblDownload" class="linkButton" style="display:inline-block;">Download</span>
+                                                    <input type="image" name="imbExportTable" id="imbExportTable" title="Download selected data in .xls format" src="bot2023-images/register_image/doc-xlsx.png" alt="Excel" />
+                                                    <input type="image" name="imbExportText" id="imbExportText" title="Download selected data in .csv format" src="bot2023-images/register_image/doc-csv.png" alt="CSV" />
+                                                </p>
+                                            </button>
+                                            <button>
+                                                <p class="v-align-middle">
+                                                    <a onclick="ShowLayer();" id="lnbPrint" title="Print data displayed on screen" href="javascript:__doPostBack(&#39;lnbPrint&#39;,&#39;&#39;)">Print</a>
+                                                    <input type="image" name="imbPrint" id="imbPrint" title="Print data displayed on screen" src="bot2023-images/print.png" alt="Print" onclick="ShowLayer();" />
+                                                </p>
+                                            </button>
+                                            <button>
+                                                <p class="v-align-middle">
+                                                    <a id="lnbMetadata" title="View metadata" class="linkButton" href="javascript:__doPostBack(&#39;lnbMetadata&#39;,&#39;&#39;)" style="display:inline-block;">Metadata</a>
+                                                    <input type="image" name="imbMetadata" id="imbMetadata" title="View metadata" src="bot2023-images/register_image/doc-pdf1.png" alt="Metadata" />
+                                                </p>
+                                            </button>
+
+                                            
+                                        </div>
+                                        <div class="block-date-month-day-filther-btw-stat">
+                                            <p>
+                                                <span id="lblPeriod">Frequency</span></p>
+                                            <select name="drpPeriod" id="drpPeriod" class="form-controlRP">
+	<option selected="selected" value="MTH">Monthly</option>
+
+</select>
+
+                                            <p>
+                                                </p>
+                                            <select name="drpFromMonth" id="drpFromMonth" class="form-controlRP">
+	<option value=""></option>
+	<option value="xxxx01xx">January</option>
+	<option value="xxxx02xx">February</option>
+	<option value="xxxx03xx">March</option>
+	<option value="xxxx04xx">April</option>
+	<option value="xxxx05xx">May</option>
+	<option selected="selected" value="xxxx06xx">June</option>
+	<option value="xxxx07xx">July</option>
+	<option value="xxxx08xx">August</option>
+	<option value="xxxx09xx">September</option>
+	<option value="xxxx10xx">October</option>
+	<option value="xxxx11xx">November</option>
+	<option value="xxxx12xx">December</option>
+
+</select>
+                                            
+                                            
+                                            <select name="drpFromYear" id="drpFromYear" class="form-controlRP">
+	<option value=""></option>
+	<option value="2012xxxx">2012</option>
+	<option value="2013xxxx">2013</option>
+	<option value="2014xxxx">2014</option>
+	<option value="2015xxxx">2015</option>
+	<option value="2016xxxx">2016</option>
+	<option value="2017xxxx">2017</option>
+	<option value="2018xxxx">2018</option>
+	<option value="2019xxxx">2019</option>
+	<option value="2020xxxx">2020</option>
+	<option value="2021xxxx">2021</option>
+	<option value="2022xxxx">2022</option>
+	<option value="2023xxxx">2023</option>
+	<option value="2024xxxx">2024</option>
+	<option selected="selected" value="2025xxxx">2025</option>
+
+</select>
+
+                                            <p>
+                                                </p>
+                                            
+                                            
+                                            
+                                            
+
+                                            <p>
+                                                <span id="lblValidPeriodRange">&nbsp;&nbsp;( MAR 2012 - JUN 2025 )</span></p>
+                                            <input type="submit" name="btnSubmit" value="Submit" onclick="ShowLayer();" id="btnSubmit" class="btws-submit" />
+                                        </div>
+
+                                        <div class="text-top-table-btw-stat">
+                                            <p>
+                                                <span id="lblLastUpdateDate" class="pull-left">Last Updated : 08 Aug 2025 09:01</span><span id="lblUOQ" class="pull-right">(Unit: Millions of Baht)</span></p>
+                                        </div>
+                                        <div class="block-table-btw-stat2">
+                                            <div id='div_dgExcel' style=' HEIGHT:410px;  WIDTH:980px;  OVERFLOW:auto; ' ><table class="Grid" cellspacing="0" cellpadding="4" rules="cols" id="dgExcel" style="border-width:0px;text-decoration:none;border-collapse:collapse;table-layout:fixed;width:100%;">
+	<tr class="btws-table-header">
+		<th align="center" style="border-bottom:1px solid #D8D8D8;width:30px;vertical-align:top;font-weight:bold;border-top:1px solid #D8D8D8;color:#000000;border-left:1px solid #D8D8D8;border-right:1px solid #D8D8D8;background-color:#EAEAEA;word-wrap:break-word;">&nbsp;</th><th align="center" style="border-bottom:1px solid #D8D8D8;width:424px;vertical-align:top;font-weight:bold;color:#000000;word-wrap:break-word;border-right:1px solid #D8D8D8;background-color:#EAEAEA;border-top:1px solid #D8D8D8;">&nbsp;</th><th align="center" style="border-bottom:1px solid #D8D8D8;width:85px;vertical-align:top;font-weight:bold;color:#000000;word-wrap:break-word;border-right:1px solid #D8D8D8;background-color:#EAEAEA;border-top:1px solid #D8D8D8;">JUN 2025 p</th><th align="center" style="border-bottom:1px solid #D8D8D8;width:85px;vertical-align:top;font-weight:bold;color:#000000;word-wrap:break-word;border-right:1px solid #D8D8D8;background-color:#EAEAEA;border-top:1px solid #D8D8D8;">&nbsp;</th><th align="center" style="border-bottom:1px solid #D8D8D8;width:85px;vertical-align:top;font-weight:bold;color:#000000;word-wrap:break-word;border-right:1px solid #D8D8D8;background-color:#EAEAEA;border-top:1px solid #D8D8D8;">&nbsp;</th><th align="center" style="border-bottom:1px solid #D8D8D8;width:85px;vertical-align:top;font-weight:bold;color:#000000;word-wrap:break-word;border-right:1px solid #D8D8D8;background-color:#EAEAEA;border-top:1px solid #D8D8D8;">&nbsp;</th><th align="center" style="border-bottom:1px solid #D8D8D8;width:85px;vertical-align:top;font-weight:bold;color:#000000;word-wrap:break-word;border-right:1px solid #D8D8D8;background-color:#EAEAEA;border-top:1px solid #D8D8D8;">&nbsp;</th><th align="center" style="border-bottom:1px solid #D8D8D8;width:85px;vertical-align:top;font-weight:bold;color:#000000;word-wrap:break-word;border-right:1px solid #D8D8D8;background-color:#EAEAEA;border-top:1px solid #D8D8D8;">&nbsp;</th><th align="center" style="border-bottom:1px solid #D8D8D8;width:85px;vertical-align:top;font-weight:bold;color:#000000;word-wrap:break-word;border-right:1px solid #D8D8D8;background-color:#EAEAEA;border-top:1px solid #D8D8D8;">&nbsp;</th><th align="center" style="border-bottom:1px solid #D8D8D8;width:85px;vertical-align:top;font-weight:bold;color:#000000;word-wrap:break-word;border-right:1px solid #D8D8D8;background-color:#EAEAEA;border-top:1px solid #D8D8D8;">&nbsp;</th><th align="center" style="border-bottom:1px solid #D8D8D8;width:85px;vertical-align:top;font-weight:bold;color:#000000;word-wrap:break-word;border-right:1px solid #D8D8D8;background-color:#EAEAEA;border-top:1px solid #D8D8D8;">&nbsp;</th>
+	</tr><tr class="btws-table-header">
+		<th align="center" style="border-bottom:1px solid #D8D8D8;width:30px;vertical-align:top;font-weight:bold;color:#000000;border-left:1px solid #D8D8D8;border-right:1px solid #D8D8D8;background-color:#EAEAEA;word-wrap:break-word;">&nbsp;</th><th align="center" style="width:424px;border-right:1px solid #D8D8D8;vertical-align:top;word-wrap:break-word;background-color:#EAEAEA;color:#000000;font-weight:bold;border-bottom:1px solid #D8D8D8;">&nbsp;</th><th align="center" style="width:85px;border-right:1px solid #D8D8D8;vertical-align:top;word-wrap:break-word;background-color:#EAEAEA;color:#000000;font-weight:bold;border-bottom:1px solid #D8D8D8;">Total Number of Account 5/</th><th align="center" style="width:85px;border-right:1px solid #D8D8D8;vertical-align:top;word-wrap:break-word;background-color:#EAEAEA;color:#000000;font-weight:bold;border-bottom:1px solid #D8D8D8;">Credit Outstanding 6/</th><th align="center" style="width:85px;border-right:1px solid #D8D8D8;vertical-align:top;word-wrap:break-word;background-color:#EAEAEA;color:#000000;font-weight:bold;border-bottom:1px solid #D8D8D8;">Amount of Outstanding over 3 months 7/</th><th align="center" style="width:85px;border-right:1px solid #D8D8D8;vertical-align:top;word-wrap:break-word;background-color:#EAEAEA;color:#000000;font-weight:bold;border-bottom:1px solid #D8D8D8;">Local Purchase Volume on Domestically-issued Cards 8/</th><th align="center" style="width:85px;border-right:1px solid #D8D8D8;vertical-align:top;word-wrap:break-word;background-color:#EAEAEA;color:#000000;font-weight:bold;border-bottom:1px solid #D8D8D8;">Local Purchase Volume on Foreign-issued Cards 8/</th><th align="center" style="width:85px;border-right:1px solid #D8D8D8;vertical-align:top;word-wrap:break-word;background-color:#EAEAEA;color:#000000;font-weight:bold;border-bottom:1px solid #D8D8D8;">Total Local Purchase Volume 8/</th><th align="center" style="width:85px;border-right:1px solid #D8D8D8;vertical-align:top;word-wrap:break-word;background-color:#EAEAEA;color:#000000;font-weight:bold;border-bottom:1px solid #D8D8D8;">Overseas Purchase Volume on Domestically-issued Cards 8/</th><th align="center" style="width:85px;border-right:1px solid #D8D8D8;vertical-align:top;word-wrap:break-word;background-color:#EAEAEA;color:#000000;font-weight:bold;border-bottom:1px solid #D8D8D8;">Cash Advance 9/</th><th align="center" style="width:85px;border-right:1px solid #D8D8D8;vertical-align:top;word-wrap:break-word;background-color:#EAEAEA;color:#000000;font-weight:bold;border-bottom:1px solid #D8D8D8;">Total Card Usage Volume 8/</th>
+	</tr><tr>
+		<td align="right" style="width:30px;border-left:1px solid #D8D8D8;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">1</td><td align="left" style="word-wrap:break-word;width:424px;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">1. Commercial Banks</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">9,352,091</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">219,157.87</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">6,217.63</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">90,664.11</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">24,813.42</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">115,477.53</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">9,906.25</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">6,512.94</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">131,896.72</td>
+	</tr><tr>
+		<td align="right" style="width:30px;border-left:1px solid #D8D8D8;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">2</td><td align="left" style="word-wrap:break-word;width:424px;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">&nbsp;&nbsp;&nbsp;&nbsp;1.1 Bank Card</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">308,704</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">4,182.46</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">52.06</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">3,763.35</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">n.a.</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">3,763.35</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">0.00</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">0.00</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">3,763.35</td>
+	</tr><tr>
+		<td align="right" style="width:30px;border-left:1px solid #D8D8D8;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">3</td><td align="left" style="word-wrap:break-word;width:424px;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">&nbsp;&nbsp;&nbsp;&nbsp;1.2 Affinity Card</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">9,043,387</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">214,975.40</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">6,165.57</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">86,900.77</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">n.a.</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">86,900.77</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">9,906.25</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">3,632.93</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">100,439.95</td>
+	</tr><tr>
+		<td align="right" style="width:30px;border-left:1px solid #D8D8D8;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">4</td><td align="left" style="word-wrap:break-word;width:424px;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">&nbsp;&nbsp;&nbsp;&nbsp;1.3 Other Corporations or Foreign Credit Card</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">n.a.</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">n.a.</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">n.a.</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">n.a.</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">24,813.42</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">24,813.42</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">n.a.</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">2,880.01</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">27,693.43</td>
+	</tr><tr>
+		<td align="right" style="width:30px;border-left:1px solid #D8D8D8;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">5</td><td align="left" style="word-wrap:break-word;width:424px;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">2. Non-Bank</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">16,878,031</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">238,401.74</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">4,055.49</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">66,215.40</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">643.76</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">66,859.16</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">7,118.03</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">10,201.80</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">84,178.99</td>
+	</tr><tr>
+		<td align="right" style="width:30px;border-left:1px solid #D8D8D8;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">6</td><td align="left" style="word-wrap:break-word;width:424px;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">&nbsp;&nbsp;&nbsp;&nbsp;2.1 Company Card</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">143,529</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">2,918.15</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">23.32</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">1,260.62</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">n.a.</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">1,260.62</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">1,355.90</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">14.17</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">2,630.69</td>
+	</tr><tr>
+		<td align="right" style="width:30px;border-left:1px solid #D8D8D8;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">7</td><td align="left" style="word-wrap:break-word;width:424px;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">&nbsp;&nbsp;&nbsp;&nbsp;2.2 Affinity Card</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">16,734,502</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">235,483.60</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">4,032.17</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">64,954.78</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">n.a.</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">64,954.78</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">5,762.13</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">10,187.63</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">80,904.54</td>
+	</tr><tr>
+		<td align="right" style="width:30px;border-left:1px solid #D8D8D8;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">8</td><td align="left" style="word-wrap:break-word;width:424px;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">&nbsp;&nbsp;&nbsp;&nbsp;2.3 Other Corporations or Foreign Credit Card</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">n.a.</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">n.a.</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">n.a.</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">n.a.</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">643.76</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">643.76</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">n.a.</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">0.00</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">643.76</td>
+	</tr><tr>
+		<td align="right" style="width:30px;border-left:1px solid #D8D8D8;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">9</td><td align="left" style="word-wrap:break-word;width:424px;border-right:1px solid #D8D8D8;color:#0072A3;border-bottom:1px solid #D8D8D8;">3. Total</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">26,230,122</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">457,559.61</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">10,273.12</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">156,879.51</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">25,457.18</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">182,336.69</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">17,024.28</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">16,714.74</td><td align="right" style="word-wrap:break-word;width:85px;border-right:1px solid #D8D8D8;color:#626262;border-bottom:1px solid #D8D8D8;">216,075.71</td>
+	</tr>
+</table></div>
+                                        </div>
+                                        <div class="text-bottom-btw-stat">
+                                            <span id="lblAnnotations"><b>Remark:</b><br>1/ From Q4/2002 onward , credit card data will be disseminated in a format provided by BOT's Noticification No.FPG.(21)C.207/2545 dated 12 November 2002. So monthly credit card data isn't available.<br>2/ From Q4/2002 onward , Non - Bank include Krungthai Card Public Company Limited  and  Krung Sriayudhya Card Co.Ltd.<br>3/ Since Jan 2005 change frequency quarterly to monthly.<br>4/ Volume of local card usage abroad during Dec 2010 and Feb 2011 increased drastically due to the error data submission, which some domestic  spending were reported to be from abroad, caused by the change in the settlement system between banks.<br>5/ Total number of account refer to number of account of credit card loan that is outstanding as at the end of period.<br>6/ Outstanding as at the end of period.<br>7/ Amount of  outstanding more than 3 months include overdue loans of which the payments of principal or interest are late by 3 months or more from the due date. These items will be reported only at the end of quarter.<br>8/ Amounts are flows within specified period.<br>9/ Amounts are flows within specified period. During 2002 - 2011, Cash Advance of Other Corporations or Foreign Credit Card included cash withdrawal from deposit account via credit card. From January 2012 onwards, data on this item display only cash advance.</span>
+                                        </div>
+
+                                        <table class="hidden" border="0" cellpadding="0" cellspacing="0" width="100%" height="93.5%" align="center" bgcolor="white">
+                                            <tr valign="top">
+                                                <td>
+                                                    <table border="0" cellpadding="0" cellspacing="0" id="tableMaina" width="100%">
+                                                        <tr>
+                                                            <td valign="top">
+                                                                <!-----------  Zone 3 (Menu) ----------->
+                                                                <table border="0" bordercolor="white" cellpadding="1" cellspacing="0" width="100%" style="table-layout: fixed;">
+                                                                    <tr valign="top" class="hidden">
+                                                                        <td>
+                                                                            <table border="0" cellpadding="0" cellspacing="0" class="MenuTopShow" width="100%" height="30px" style="table-layout: fixed;" background="Image/bg_menu3.gif">
+                                                                                <tr>
+                                                                                    <td align="left" valign="middle" width="100%">
+                                                                                        <input type="image" name="imbSortPeriod" id="imbSortPeriod" title="Sort period Ascending– Descending" class="linkButton" src="Image/sort-revised2.gif" alt="Sort Period" onclick="ShowLayer();" />
+                                                                                        &nbsp;&nbsp;&nbsp;
+                                                                            
+                                                                                        &nbsp;
+                                                                            
+                                                                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                                                            
+                                                                            &nbsp;&nbsp;&nbsp;&nbsp;
+                                                                            
+                                                                            
+                                                                                    </td>
+                                                                                    <td align="right" valign="middle" width="280px">&nbsp;
+                                                                                    </td>
+                                                                                </tr>
+                                                                            </table>
+                                                                        </td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <!-- Menu Bottom -->
+                                                                        <td>&nbsp;&nbsp; 
+                                                                   <!-- original get period asp.net -->
+                                                                            &nbsp;&nbsp;&nbsp;                                                                
+                                                                   &nbsp;                                                               
+                                                                   &nbsp;&nbsp;                                                               
+                                                                   &nbsp;       
+                                                                   &nbsp;&nbsp;     
+                                                                               
+                                                                    
+                                                                   
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+
+                                                                <!-----------  Zone 4 (Graph) ----------->
+                                                                <table border="0" cellpadding="0" cellspacing="0" class="GraphHide" width="100%" height="200px" style="table-layout: fixed;">
+                                                                    <tr align="center">
+                                                                        <td>
+                                                                            <span id="graphPrint"></span>
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+
+                                                                <!-----------  Zone 5 (Unit of quantity) ----------->
+
+                                                                <table border="0" cellpadding="0" cellspacing="0" class="UCReportUnit" width="100%" height="15px" style="table-layout: fixed; margin-top: 10px; margin-bottom: 10px">
+                                                                    <tr valign="top">
+                                                                        <td align="left" width="50%">&nbsp;&nbsp;
+                                                                        </td>
+                                                                        <td align="right" width="50%">&nbsp;&nbsp;
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+
+                                                                <!-----------  Zone 6 (Data Grid) ----------->
+
+                                                                <table border="0" cellpadding="0" cellspacing="0" height="410px" align="center">
+                                                                    <tr>
+                                                                        <td></td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                        </tr>
+
+                                                        <tr>
+                                                            <td valign="top" width="100%">
+                                                                <br />
+                                                                <!-----------  Zone 7 (Anotation and Relatedlink) ----------->
+                                                                <table width="980px" border="0" cellpadding="0" cellspacing="0" height="300px" style="table-layout: fixed;" align="center">
+                                                                    <tr>
+                                                                        <td valign="top" align="left" width="980px" class="AnotationShow">
+
+                                                                            <div id='div_Anno' style='width: 980px; height: 300px;'>
+                                                                                <table width="100%" height="100%" style="table-layout: fixed;" class="UCAnotation">
+                                                                                    <tr>
+                                                                                        <td valign="top"></td>
+                                                                                    </tr>
+                                                                                </table>
+                                                                            </div>
+                                                                        </td>
+                                                                        <td valign="top" align="left" width="0px" class="RelatedlinkHide">
+
+                                                                            <div id="div1" style="width: 0px; height: 300px;">
+                                                                                <table width="100%" height="100%" style="table-layout: fixed; border-left: 1px solid #D8D8D8;" class="UCRelatedLink">
+                                                                                    <tr>
+                                                                                        <td valign="top">
+                                                                                            <span id="lblRelatedLinks"><b>Related Links:</b><br></span>
+                                                                                        </td>
+                                                                                    </tr>
+                                                                                </table>
+                                                                            </div>
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <span id="javaScriptBlock"></span>
+
+
+
+                                        <!-- TrueHits -->
+                                        <script type="text/javascript" src="https://lvs.truehits.in.th/datasecure/c0002215.js"></script>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+<script language=javascript>
+
+				// trims the height of the div surrounding the results table
+				// so that if a not a lot of results are returned,
+				// you dont have a lot of blank space between the results and
+				// the last buttons on the page
+				var divTbl = document.getElementById('div_dgExcel');
+				var resultsTable = divTbl.children[0];
+				if ( typeof(resultsTable) != 'undefined' )
+				{
+				//alert( 'div ' + divTbl.offsetHeight + ' results: ' +  resultsTable.offsetHeight );
+				if( divTbl.offsetHeight + 3 > resultsTable.offsetHeight ) 
+					divTbl.style.height = resultsTable.offsetHeight + 50;
+				}
+				
+</script><script language=javascript>
+FreezeGridColumns('dgExcel',2);
+</script></form>
+                <!-- News Media Detail Page -->
+                <div id="loadSpinner" class="loader" style="display: none;">
+                    <div class="loader-icon"></div>
+                </div>
+            </div>
+
+            <!-- ========================================================== -->
+            <!------- Footer ------->
+            <div class="main-footer">
+                <div class="top">
+                    <div class="container custom-container">
+                        <div class="row">
+                            <div class="col-footer col-12 col-md-3">
+                                
+                            </div>
+                            <div class="col-footer col-12 col-md-2">
+                                <h3>Supports</h3>
+                                <ul>
+                                    <li>
+                                        <a href="https://www.bot.or.th/th/contact-us.html">Contact Us</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.bot.or.th/th/faqs.html">FAQs</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.bot.or.th/th/helps-complaints.html">Helps / Complaints</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.bot.or.th/th/sitemap.html">Sitemap</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-footer col-12 col-md-2">
+                                <h3>Useful Links</h3>
+                                <ul>
+                                    <li>
+                                        <a href="https://www.bot.or.th/th/info-center.html">Information Center Electronic Bank of Thailand</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.bot.or.th/th/financial-institutions-holiday.html">Financial Institutions Holidays</a>
+                                    </li>
+                                    <li>
+                                        <a href="http://www.bot.or.th/th/about-us/recruitment.html">Career</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-footer col-12 col-md-2">
+                                <h3>Subscribe to BOT Updates</h3>
+                                <div class="contact">
+                                    <img class="mail" src="bot2023-images/contact-mail.png" alt="">
+                                    <p>
+                                        Never miss your intersted issues from<br class="is-mobile">
+                                        the BOT
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-footer col-12 col-md-3 col-social">
+                                <h3>Follow Us</h3>
+                                <div class="group-social">
+                                    <a href="https://www.facebook.com/bankofthailandofficials">
+                                        <i class="icon-ic-facebook"></i>
+                                    </a>
+                                    <a href="https://www.twitter.com/bankofthailand">
+                                        <i class="icon-ic-twitter"></i>
+                                    </a>
+                                    <a href="@("https://www.youtube.com/@BankofThailandofficial")">
+                                        <i class="icon-ic-youtube"></i>
+                                    </a>
+                                    <a href="https://www.instagram.com/bankofthailand.official">
+                                        <i class="icon-ic-instagram"></i>
+                                    </a>
+                                    <a href="https://page.line.me/bankofthailand">
+                                        <i class="icon-ic-line"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mid">
+                    <a href="https://www.bot.or.th/th/our-services/bank-of-thailand-learning-center.html">
+                        <div class="logo-footer">
+                            <img src="bot2023-images/logo-footer1.png" alt="">
+                        </div>
+                    </a>
+                    <a href="https://www.pier.or.th">
+                        <div class="logo-footer">
+                            <img src="bot2023-images/logo-footer2.png" alt="">
+                        </div>
+                    </a>
+                    <a href="https://tide.pier.or.th">
+                        <div class="logo-footer">
+                            <img src="bot2023-images/logo-footer3.png" alt="">
+                        </div>
+                    </a>
+                </div>
+                <div class="bottom">
+                    <p class="copy">© Bank of Thailand. All rights reserved.</p>
+                    <p class="copy"><a href="https://www.bot.or.th/th/terms-and-condition.html">Terms & Conditions</a> | <a href="http://www.bot.or.th/th/privacy-policy.html">Personal Data Privacy Policy</a> | <a href="https://www.bot.or.th/th/cookie-policy.html">Cookie Policy</a></p>
+                </div>
+
+
+            </div>
+            <!------- Footer ------->
+        </div>
+        <div style="display: none">
+            <span id="lblReportTitle">FI_CB_080_S3 Credit Card Data Classified by Types of Cards (Mar.2012-Jun.2025) 1/ 2/ 3/ 4/</span>
+        </div>
+    </div>
+    <script type="text/javascript" language="JavaScript" src="bot2023-libs/jquery/jquery.min.js"></script>
+    <script type="text/javascript" language="JavaScript" src="bot2023-libs/bootstrap/js/bootstrap.min.js"></script>
+    
+    <script type="text/javascript" language="JavaScript" src="bot2023-js/loading.js"></script>
+    <script type="text/javascript" language="JavaScript" src="bot2023-js/fix.js"></script>
+
+        <script type="text/javascript" language="JavaScript" src="bot2023-js/truehit.js"></script>
+        <!-- Google tag (gtag.js) -->
+        <script async src=https://www.googletagmanager.com/gtag/js?id=G-NLQFGWVNXN></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag() { dataLayer.push(arguments); }
+            gtag('js', new Date());
+
+            gtag('config', 'G-NLQFGWVNXN');
+        </script>
+    
+     
+</body>
+
+
+</html>
