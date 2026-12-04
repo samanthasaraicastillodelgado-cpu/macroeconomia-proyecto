@@ -1,0 +1,15 @@
+{
+  "date": "2026-10-18",
+  "original": 200,
+  "included": 109,
+  "excluded": 91,
+  "previouslyPending": 78,
+  "additionalExclusions": 13,
+  "blocks": {
+    "C": 31,
+    "I": 19,
+    "G": 18,
+    "XM": 41
+  },
+  "criterion": "Conservar fichas con cifras bilaterales documentadas y notas; excluir datos faltantes o sustituciones no sustentadas. La inclusión no garantiza equivalencia perfecta ni una nueva verificación de todas las fuentes."
+}

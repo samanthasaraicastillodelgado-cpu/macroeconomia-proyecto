@@ -1,0 +1,59 @@
+{
+  "I48": {
+    "status": "Completo",
+    "mexicoYear": "2024",
+    "mexico": "700 patentes concedidas a residentes",
+    "thailandYear": "2024",
+    "thailand": "391 patentes concedidas a residentes",
+    "condition": "Comparable: concesiones a residentes en la oficina nacional; registradas se operacionaliza como concedidas.",
+    "mexicoAnalysis": "La OMPI registra 700 concesiones a residentes en México durante 2024.",
+    "thailandAnalysis": "La misma tabla registra 391 concesiones a residentes en Tailandia.",
+    "comparison": "México registra 309 concesiones más; el cociente es 1.79. Son conteos absolutos, sin ajustar por población.",
+    "conclusion": "México supera a Tailandia en este conteo anual de concesiones domésticas a residentes; no mide por sí solo la calidad o el valor comercial de las invenciones.",
+    "sources": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-941-2025-en-world-intellectual-property-indicators-2025.pdf",
+    "method": "World Intellectual Property Indicators 2025, tabla A61, páginas impresas 61–62, columna Grants by office / Resident, año 2024. Se excluyen solicitudes, concesiones en el extranjero y patentes vigentes. Corrige el anterior dato de 694 mexicanos: nacionalidad y residencia no son idénticas. Tampoco usar la columna grants by origin (1,122 y 736), que agrega concesiones en el extranjero.",
+    "observation": "Verificado el 18/10/2026. Recuperado mediante fuente internacional con clasificación explícita por residencia."
+  },
+  "C08": {
+    "status": "Con aproximación",
+    "mexicoYear": "2024",
+    "mexico": "5.7 % del consumo privado; cuentas nacionales",
+    "thailandYear": "2023",
+    "thailand": "3.38 % del consumo de hogares en mercado interno; cuentas nacionales",
+    "condition": "Referencia de cuentas nacionales, años y cobertura diferentes; no equivale a la participación en el gasto monetario de encuesta.",
+    "mexicoAnalysis": "INEGI publica una participación de 5.7 % para muebles, artículos para el hogar y su preservación en el consumo privado de 2024.",
+    "thailandAnalysis": "La tabla 10.6 permite calcular 362,463 / 10,732,768 × 100 = 3.3772 % para mobiliario, equipo y mantenimiento del hogar en 2023.",
+    "comparison": "Se dispone de una referencia cuantitativa para ambos países, pero México incluye hogares e instituciones privadas sin fines de lucro y Tailandia utiliza consumo doméstico de hogares; tampoco coincide el año.",
+    "conclusion": "Las cifras documentan la importancia del equipamiento doméstico, sin sustentar una clasificación estricta entre países.",
+    "sources": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/pibactpibact2024_RR.pdf\nhttps://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2025_webPage/File%20SYB/2025/10/T%2010.6%202025.pdf",
+    "method": "México: CBS 2024, distribución del consumo privado, porcentaje publicado. Tailandia: NSO/NESDC Statistical Yearbook 2025, tabla 10.6, precios corrientes. El denominador de las categorías de gasto es Consumption expenditure of households (10,732,768 millones THB), antes de ISFLSH y ajuste de viajes internacionales. Se conserva como aproximación explícita y no se sustituye por el rubro conjunto de vivienda de la encuesta SES.",
+    "observation": "Revisión 18/10/2026. Recuperación de referencia numérica; falta una base homogénea de encuesta para comparación estricta."
+  },
+  "C22": {
+    "status": "Con aproximación",
+    "mexicoYear": "2025; precios promedio de 2024",
+    "mexico": "268.57 MXN/día general; 404.47 MXN/día frontera norte, a precios de 2024",
+    "thailandYear": "2025; precios promedio de 2024",
+    "thailand": "337.45–400.54 THB/día a precios de 2024; rango territorial",
+    "condition": "Cálculo real con IPC anual nacional y tarifas legales; no son salarios medios ni una comparación de poder adquisitivo internacional.",
+    "mexicoAnalysis": "Los mínimos nominales de 278.80 y 419.88 MXN diarios se deflactan con el IPC promedio de 2025 respecto a 2024.",
+    "thailandAnalysis": "El rango legal de enero de 2025 es 337–400 THB por día. Se expresa a precios de 2024; en julio se extendió el máximo a más territorios y actividades.",
+    "comparison": "Cada valor conserva su moneda nacional. La comparación de capacidad de compra entre países requiere PPA o canastas equivalentes; no basta comparar 268.57 con 337.45.",
+    "conclusion": "La conversión a precios constantes permite distinguir el piso legal nominal de su valor real. Las diferencias territoriales impiden tratar el rango tailandés como un promedio nacional.",
+    "sources": "https://www.gob.mx/stps/prensa/consejo-de-representantes-de-la-conasami-acuerda-incremento-de-12-a-los-salarios-minimos-en-2025?idiom=es-MX\nhttps://www.mol.go.th/en/news/workers-celebrate-wage-committee-approves-400-baht-minimum-wage-in-4-provinces-and-1-district-effective-january-1-2025\nhttps://api.worldbank.org/v2/country/MEX;THA/indicator/FP.CPI.TOTL?date=2024:2025&format=json",
+    "method": "Salario real = tarifa nominal 2025 × IPC promedio 2024 / IPC promedio 2025. WDI FP.CPI.TOTL: México 184.432651983998 y 191.458760485976; Tailandia 122.565286834796 y 122.401497502466. Se utiliza IPC anual, no inflación diciembre/diciembre. El cálculo describe tarifas de enero deflactadas con precios promedio anuales, no un salario anual ponderado por personas y vigencias. Datos IPC conservados en work/wdicpi.txt, actualización WDI 08/10/2026.",
+    "observation": "Revisión 18/10/2026. Cálculo derivado y alcance territorial explícitos; no sustituye una serie oficial ponderada de salario mínimo real."
+  },
+  "C34": {
+    "status": "Información parcial",
+    "thailandYear": "2023",
+    "thailand": "1.42 % del ingreso disponible neto; cálculo de cuentas nacionales",
+    "condition": "Tailandia recuperada con ahorro e ingreso netos; México todavía requiere consumo de capital fijo del sector hogares.",
+    "thailandAnalysis": "El ahorro neto fue 146,446 millones THB y el ingreso disponible neto calculado fue 10,338,264 millones THB: su cociente es 1.4165 %.",
+    "comparison": "No se compara la tasa neta tailandesa con el 14.52 % de ahorro bruto mexicano, porque mezclar bruto y neto alteraría el resultado.",
+    "conclusion": "La tasa tailandesa queda documentada; la comparación bilateral permanece incompleta hasta recuperar el ahorro y el ingreso netos mexicanos.",
+    "sources": "https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2025_webPage/File%20SYB/2025/10/T%2010.12%202025.pdf\nhttps://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/si/CSI2024_CP.pdf",
+    "method": "Tailandia: ahorro neto / (ingreso disponible bruto − consumo de capital fijo) × 100 = 146446 / (10572714 − 234450) × 100. La tabla agrega 128778 millones THB por ajuste de derechos de pensión al obtener ahorro; aquí el denominador es ingreso neto sin ese ajuste. Si se agrega al denominador, resulta 1.40 %, convención distinta que debe identificarse. Fuente NSO/NESDC, tabla 10.12. No usar ingresos y gastos medios de SES como reemplazo.",
+    "observation": "Verificado el 18/10/2026. Recuperación parcial: dato numérico tailandés; México no cerrado."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "original": 200,
+  "included": 200,
+  "excluded": 0,
+  "evidence": {
+    "documented": 109,
+    "partial": 66,
+    "unverified": 16,
+    "not_equivalent": 9
+  },
+  "updatedCodes": []
+}
